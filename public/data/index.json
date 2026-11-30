@@ -1,5 +1,17 @@
 [
   {
+    "edition_date": "2026-11-30",
+    "headline": "Regulační tlak na polovodiče roste: Nvidia míří před zákonodárce a utužuje exportní kontroly",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "MSFT",
+      "GOOGL"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-11-27",
     "headline": "Black Friday na trzích: Short-covering rally po 6bilionovém výprodeji narazila na tvrdou realitu sazeb",
     "market_regime": "Cautious / Rates-Driven",

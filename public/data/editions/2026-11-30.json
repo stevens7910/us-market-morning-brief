@@ -1,0 +1,235 @@
+{
+  "meta": {
+    "edition_date": "2026-11-30",
+    "generated_at_cet": "18:02 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Regulační tlak na polovodiče roste: Nvidia míří před zákonodárce a utužuje exportní kontroly",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Technologický sektor v napětí: Jensen Huang míří do Kongresu a paměti táhnou trh",
+    "top_bullets": [
+      "Nasdaq 100 uzavřel silněji o +1,01 % na 26 996,72 bodu, přičemž výnos 10letých dluhopisů USA vzrostl o 4,0 bp na 4,98 %.",
+      "Micron Technology (MU) prudce posílil o +7,13 % díky silnému cyklu paměťových čipů a rostoucí poptávce po AI infrastruktuře.",
+      "NVIDIA (NVDA) čelí zpřísněným exportním kontrolám a chystá se na slyšení šéfa Jensena Huanga v americkém Kongresu."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 330,55",
+      "change_pct": 0.45
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "26 996,72",
+      "change_pct": 1.01
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 789,13",
+      "change_pct": 0.03
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 743,78",
+      "change_pct": -0.24
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,98 %",
+      "change_bp": 4.0
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "23,07",
+      "change_pct": -3.11
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "104,56",
+      "change_pct": 0.53
+    }
+  ],
+  "lead_story": {
+    "title": "Regulační tlak na polovodiče roste: Nvidia míří před zákonodárce a utužuje exportní kontroly",
+    "summary_paragraphs": [
+      "Americké akciové trhy zahajují poslední týden roku s obnoveným optimismem v technologickém sektoru, avšak pod drobnohledem regulátorů. Hlavní pozornost investorů se soustředí na CEO společnosti NVIDIA Jensena Huanga, který zamíří do amerického Kongresu čelit dotazům ohledně exportních omezení pokročilých čipů. Společnost v reakci na politický tlak sama posiluje kontrolní mechanismy dodávek, což vyvolává nervozitu ohledně budoucích marží a růstového tempa v klíčových asijských teritoriích.",
+      "Zatímco giganti jako Microsoft a Amazon čelí hrozbě nových přísných pravidel pro cloudové služby v pozici tzv. gatekeeperů, dodavatelský řetězec polovodičů zažívá výraznou diverzifikaci. Wall Street začíná přehodnocovat své sázky v polovodičovém komplexu – zatímco Nvidia mírně oslabuje pod tíhou blížícího se slyšení, výrobci paměťových čipů v čele s Micronem těží z masivního strukturálního hladu po HBM pamětích pro umělou inteligenci.",
+      "Makroekonomické pozadí mezitím nadále určují úrokové sazby. Výnos amerických desetiletých dluhopisů se posunul na 4,98 %, což udržuje tlak na valuace růstových společností a nutí institucionální investory k selektivnějšímu výběru titulů. Indikátor tržní volatiliy VIX poklesl na 23,07 bodu, což signalizuje, že trh sice oceňuje politická rizika, avšak odmítá panikařit."
+    ],
+    "second_order_effects": [
+      "Zpřísnění exportních pravidel pro Nvidii otevírá prostor konkurenčním firmám a mění dynamiku dodávek pro datová centra v Izraeli a na Blízkém východě.",
+      "Růst výnosů státních dluhopisů nad 4,95 % zvyšuje diskontní sazby pro budoucí cash flow technologických gigantů, což podporuje rotaci do dividendově stabilnějších titulů v sektoru utilit.",
+      "Nová regulace cloudových služeb ze strany antimonopolních úřadů může vynutit restrukturalizaci licenčních poplatků Microsoftu a Amazonu."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "MSFT",
+      "GOOGL"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+      },
+      {
+        "name": "Investing.com US Markets",
+        "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Tržní poptávka & Cyklus",
+      "headline": "Micron roste o 7,13 % díky silnému oživení trhu s paměťovými čipy",
+      "analysis": "Akcie Micronu vyskočily o 7,13 % na 693,10 USD poté, co analytici z KB Securities označili poptávku po AI pamětech za silně podceněnou. Trh s paměťovými čipy prochází strukturálním oživením, které táhne marže nad historické průměry. Investoři přehodnocují valuace celého sektoru směrem nahoru před nadcházejícími výsledky v prosinci.",
+      "thesis_impact": "Silná poptávka po HBM pamětech potvrzuje, že cyklus polovodičů pro AI infrastrukturu zdaleka nekončí a přináší nadstandardní cash flow.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Neutral",
+      "event_type": "Regulace & Politika",
+      "headline": "Jensen Huang míří do Kongresu kvůli exportním kontrolám čipů",
+      "analysis": "Nvidia čelí zostřené kontrole ze strany amerických zákonodárců a utužuje vlastní exportní pravidla před nadcházejícím slyšením CEO Jensena Huanga. Akcie uzavřely mírně v plusu na 151,14 USD (+0,43 %), avšak trh citlivě vnímá politická rizika spojená s dodávkami do klíčových zahraničních destinací. Objevují se rovněž zprávy o možných změnách ve správní radě.",
+      "thesis_impact": "Regulační zásahy a politický tlak v USA představují hlavní brzdu pro krátkodobý růst valuace a vyžadují opatrnější alokaci.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-weighs-sweeping-board-changes-164635786.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Bearish",
+      "event_type": "Antimonopolní regulace",
+      "headline": "Microsoft a Amazon čelí novým přísným pravidlům pro cloudové giganty",
+      "analysis": "Cloudové divize Microsoftu a Amazonu mají podle důvěrných zdrojů spadnout pod nová, velmi přísná pravidla pro Big Tech gatekeepry. Akcie Microsoftu oslabily o 0,64 % na 489,70 USD. Současně se společnost potýká s rostoucí konkurencí ze strany Amazonu v oblasti podnikových AI aplikací, což mírně zvyšuje tlak na marže v segmentu inteligentního cloudu.",
+      "thesis_impact": "Zásahy regulátorů mohou zpomalit monetizaci cloudových AI služeb a zvýšit compliance náklady, což zatíží dlouhodobou ziskovost.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Technologický pokrok",
+      "headline": "Google DeepMind sází na rekurzivní sebezdokonalování v AI",
+      "analysis": "Alphabet posílil o výrazných 5,77 % na 290,83 USD, podpořen silnou technologickou náladou a pokroky v divizi Google DeepMind, která reportuje úspěchy v rekurzivním sebezdokonalování modelů. Společnost se rovněž blíží k urovnání rozsáhlého sporu s americkými školními districty ohledně platformy YouTube, což trh vzhledem k silné rozvaze vnímá bez větších obav.",
+      "thesis_impact": "Pokroky v oblasti autonomního vývoje modelů posilují pozici Alphabetu v technologickém závodě s OpenAI a Anthropic.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-google-deepmind-credits-recursive-self-improvement-for-recent-ai-advances-163627830.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový vývoj",
+      "headline": "Vistra stabilně roste v kontextu poptávky po energetické infrastruktuře",
+      "analysis": "Akcie Vistra Corp. zpevnily o 2,69 % na 125,95 USD. Sektor utilit nadále těží z dlouhodobých kontraktů na dodávky elektřiny pro datová centra, přičemž investoři hodnotí pozici firmy vůči konkurenčním hráčům jako Constellation Energy.",
+      "thesis_impact": "Stabilní fundamentální poptávka po bezuhlíkové energii nadále tvoří silnou protiváhu k výkyvům v technologickém sektoru.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://www.trefis.com/stock/vst/articles/629643/is-vistra-stock-priced-right-against-its-peers/2026-11-30?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový vývoj",
+      "headline": "Constellation Energy rozšiřuje své portfolio mimo čistou jadernou energetiku",
+      "analysis": "Constellation Energy uzavřela mírně výše na 238,70 USD (+0,25 %). Analytici poukazují na to, že firma úspěšně diverzifikuje své zdroje příjmů za hranice samotného jaderného jádra, aby uspokojila rostoucí hlad technologických gigantů po spolehlivé energii.",
+      "thesis_impact": "Diverzifikace energetického mixu posiluje dlouhodobou stabilitu cash flow bez závislosti na jediném typu zdroje.",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/11/30/constellation-is-no-longer-just-a-nuclear-stock-heres-where-it-gets-its-power-from/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Utility",
+      "signal_score": 1,
+      "sentiment": "Neutral",
+      "event_type": "Tržní šum",
+      "headline": "NextEra Energy stabilní bez nových primárních korporátních zpráv",
+      "analysis": "Akcie NextEra Energy oslabily o 0,52 % na 84,51 USD v poklidném obchodování. Titul se nadále opírá o silnou dividendovou historii a stabilní poptávka po obnovitelných zdrojích, žádné nové fundamentální zprávy za posledních 24 hodin nebyly publikovány.",
+      "thesis_impact": "Pozice zůstává beze změny; slouží jako stabilní defenzivní prvek portfolia.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://www.tikr.com/blog/how-many-shares-of-nextera-energy-aep-or-xcel-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261128-9mhp8xfh&.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "15:45",
+        "event": "Index nákupních manažerů v Chicago (Chicago PMI)",
+        "importance": "Medium",
+        "consensus": "48,5",
+        "previous": "47,9"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Prodeje dříve uzavřených domů (Pending Home Sales)",
+        "importance": "High",
+        "consensus": "+0,4 %",
+        "previous": "-1,2 %"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
