@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-02",
+    "headline": "Trhy ignorují rostoucí výnosy a sázejí na AI infrastrukturu; Sněmovna schválila klíčový zákon BAAJA",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "CEG",
+      "VST",
+      "MSFT"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-11-30",
     "headline": "Regulační tlak na polovodiče roste: Nvidia míří před zákonodárce a utužuje exportní kontroly",
     "market_regime": "Cautious / Rates-Driven",

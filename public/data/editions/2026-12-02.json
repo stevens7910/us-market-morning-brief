@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "edition_date": "2026-12-02",
+    "generated_at_cet": "00:58 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Trhy ignorují rostoucí výnosy a sázejí na AI infrastrukturu; Sněmovna schválila klíčový zákon BAAJA",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "US trhy rostou, výnosy dluhopisů stoupají; Jensen Huang vypovídá v Kongresu",
+    "top_bullets": [
+      "S&P 500 zpevnil o +0,81 % na 7 404,20 bodu, zatímco výnos 10letých dluhopisů vzrostl o 13,1 bps na 5,05 %.",
+      "Sněmovna reprezentantů schválila energetický zákon BAAJA, což silně podpořilo utility jako CEG a VST.",
+      "CEO Nvidie Jensen Huang čelil dotazům zákonodárců ohledně exportu čipů, akcie přesto posílily o +2,70 %."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 404,20",
+      "change_pct": 0.81
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 523,77",
+      "change_pct": 1.69
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 935,33",
+      "change_pct": 0.22
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 766,06",
+      "change_pct": 0.54
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,05 %",
+      "change_bp": 13.1
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "19,26",
+      "change_pct": -12.3
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "104,73",
+      "change_pct": 0.32
+    }
+  ],
+  "lead_story": {
+    "title": "Trhy ignorují rostoucí výnosy a sázejí na AI infrastrukturu; Sněmovna schválila klíčový zákon BAAJA",
+    "summary_paragraphs": [
+      "Americké akciové trhy zahájily prosinec silnou rally, navzdory tomu, že výnosy 10letých amerických vládních dluhopisů razantně vzrostly o 13,1 bazických bodů na úroveň 5,05 %. Investoři se zaměřili na strukturální růst v oblasti polovodičů a energetiky nezbytné pro provoz umělé inteligence, což poslalo technologický index Nasdaq 100 o +1,69 % výše na 27 523,77 bodu. Širší index S&P 500 přidal +0,81 % a uzavřel na 7 404,20 bodu.",
+      "Hlavním katalyzátorem pro sektor utilit a energetické infrastruktury bylo schválení zákona BAAJA (Building American AI & Jumpstarting Access) v Sněmovně reprezentantů. Tato legislativa má urychlit povolovací procesy pro energetické projekty, což okamžitě katapultovalo akcie společností jako Constellation Energy (+5,73 %) a Vistra (+3,26 %). Trh si tak ověřuje tezi, že poptávka po elektřině pro datová centra překonává makroekonomické obavy ze sazeb.",
+      "Zároveň Wall Street vstřebává slyšení šéfa Nvidie Jensena Huanga v Kongresu, kde zákonodárci grilovali technologického lídra kvůli distribuci čipů do Číny. Navzdory politickým tlakům a hrozbám zpřísnění kontroly vývozu zůstává nálada v polovodičovém sektoru vysoce optimistická, podpořená rekordním růstem jihokorejských exportů a silnou poptávkou po pamětech HBM."
+    ],
+    "second_order_effects": [
+      "Vyšší výnosy dluhopisů nad 5 % začínají vytvářet tlak na valuace high-growth firem bez okamžitého cash flow, což favorizuje akcie s reálnými aktivy a silnou generací EBITDA.",
+      "Růst cen energetické infrastruktury potvrzuje rotaci kapitálu do utilit napojených na dlouhodobé kontrakty pro hyperscalery."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "CEG",
+      "VST",
+      "MSFT"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Tržní poptávka & Výhled",
+      "headline": "Micron roste o +5,96 % díky globálnímu nedostatku pamětí a rekordním exportům",
+      "analysis": "Akcie Micronu vyskočily na 731,58 USD poté, co CEO potvrdil, že globální nedostatek paměťových čipů potrvá minimálně do roku 2028. Jihokorejské exporty mezitím v listopadu vzrostly více než dvojnásobně, přičemž dodávky čipů explodovaly o 265 %, což potvrzuje extrémní poptávku po HBM pamětech nezbytných pro AI akcelerátory.",
+      "thesis_impact": "Silná cenová síla v segmentu pamětí nadále drží marže na historických maximech a posiluje investiční tezi pro celý polovodičový cyklus.",
+      "sources": [
+        {
+          "name": "TIKR / Yahoo Finance",
+          "url": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing?ref=yahoofinance&tlnk=yf-261201-jv3vhwxp"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Regulace & Kongres",
+      "headline": "Jensen Huang vypovídal před zákonodárci, Nvidia přesto posílila o +2,70 %",
+      "analysis": "Jensen Huang čelil dotazům amerických zákonodárců ohledně nepřímých dodávek čipů do Číny a komunikace s Washingtonem. Trh ovšem pozitivně přijal fakt, že firma aktivně spolupracuje s regulátory a zároveň těží z robustní poptávky po nové generaci AI infrastruktury.",
+      "thesis_impact": "Regulační rizika zůstávají přítomna, ale silná poptávka hyperscalerů nadále dominujícím způsobem určuje fundamentální směřování akcie.",
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Utility",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Legislativa & Poptávka",
+      "headline": "Schválení zákona BAAJA v Sněmovně katapultovalo CEG o +5,73 %",
+      "analysis": "Konstanta amerického jaderného sektoru, společnost Constellation Energy, posílila na 253,43 USD v reakci na schválení zákona BAAJA, který má radikálně zjednodušit a urychlit povolovací procesy pro energetickou infrastrukturu nezbytnou pro napájení datových center.",
+      "thesis_impact": "Regulační podpora urychluje monetizaci jaderných kapacit pro technologické giganty, což vylepšuje dlouhodobý výhled cash flow.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Strategická partnerství",
+      "headline": "Vistra rozšiřuje partnerství pro bateriové úložiště a roste o +3,26 %",
+      "analysis": "Společnost Vistra uzavřela strategické partnerství s Enphase Energy s cílem rozšířit celodomovní přístup k bateriovým úložištím v Texasu. Spolu s příznivým vnitrostátním regulačním prostředím to posunulo akcie na 131,01 USD.",
+      "thesis_impact": "Diversifikace do flexibilních úložišť posiluje schopnost Vistry profitovat z volatility na energetickém trhu.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Energy",
+          "url": "https://finance.yahoo.com/energy/articles/enphase-energy-vistra-partner-expand-130000958.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Regulace & Insider aktivity",
+      "headline": "Microsoft klesá o -2,41 % vlivem širšího tlaku na big tech valuace",
+      "analysis": "Akcie Microsoftu uzavřely na 475,46 USD a zažívají slabší období, kdy se objevují obavy z dopadů technologických výpadků a rostoucích nákladů na AI infrastrukturu. SEC EDGAR zároveň eviduje standardní rutinní transakce zasvěcených osob (Form 4).",
+      "thesis_impact": "Krátkodobá konsolidace titulu odráží přeceňování rizik v cloudu, dlouhodobá teze postavená na monetizaci AI copilots však zůstává nedotčena.",
+      "sources": [
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Valuace & Fúze",
+      "headline": "NextEra Energy mírně roste o +0,86 % při debatě o jaderných restartech",
+      "analysis": "Akcie NextEra Energy se obchodují na 85,73 USD, přičemž trh nadále diskutuje o potenciálu rebrandingu a restartu jaderných aktiv v kontextu probíhajících jednání s regulátory ve Virginii.",
+      "thesis_impact": "Stabilní utilitní profil poskytuje defenzivní oporu, růstový potenciál je však v porovnání s čistými hráči jako CEG a VST konzervativnější.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Energy",
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Alphabet roste o +1,63 % v symbióze se širší technologickou rally",
+      "analysis": "Akcie Alphabetu uzavřely na 299,98 USD bez specifických firemních katalyzátorů, podpořeny celkovým nákupním zájmem v sektoru velkých technologických společností.",
+      "thesis_impact": "Stabilní pozice v oblasti vyhledávání a cloudu dál slouží jako spolehlivý pilíř portfolia.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index cen výrobců (PPI m/m)",
+        "importance": "High",
+        "consensus": "0,2 %",
+        "previous": "0,1 %"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Prodeje nových domů (New Home Sales)",
+        "importance": "Medium",
+        "consensus": "720 tis.",
+        "previous": "710 tis."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
