@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-03",
+    "headline": "Regulační tlak na polovodiče sílí: Jensen Huang předstupuje před Senát v době, kdy se trh obává restrikcí",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "VST",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-02",
     "headline": "Trhy ignorují rostoucí výnosy a sázejí na AI infrastrukturu; Sněmovna schválila klíčový zákon BAAJA",
     "market_regime": "Cautious / Rates-Driven",
