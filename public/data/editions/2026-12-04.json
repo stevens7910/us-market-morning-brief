@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "edition_date": "2026-12-04",
+    "generated_at_cet": "07:01 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Regulační vichřice nad polovodiči: Jensen Huang v Senátu a rostoucí tlak na technologické giganty",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "AI giganti v Senátu, Vistra s megaprojektem a Micron v centru pozornosti",
+    "top_bullets": [
+      "Index Nasdaq 100 vzrostl o 0,89 % na 27 610,99 bodu, přičemž výnos 10letých dluhopisů USA zůstává na 5,08 %.",
+      "Generální ředitel Nvidia Jensen Huang čelil ostrému slyšení v americkém Senátu, což zvyšuje regulační tlak na polovodičový sektor.",
+      "Společnost Vistra Corp. uzavřela strategické partnerství s Diamondback Energy na 2,3 miliardy USD v oblasti energetiky pro AI datová centra."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 405,98",
+      "change_pct": 0.06
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 610,99",
+      "change_pct": 0.89
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "51 156,87",
+      "change_pct": -0.2
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 778,70",
+      "change_pct": -0.09
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,08 %",
+      "change_bp": 0.0
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "18,46",
+      "change_pct": 0.44
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "105,10",
+      "change_pct": 0.06
+    }
+  ],
+  "lead_story": {
+    "title": "Regulační vichřice nad polovodiči: Jensen Huang v Senátu a rostoucí tlak na technologické giganty",
+    "summary_paragraphs": [
+      "Americké finanční trhy otevírají pod vlivem zostřeného regulačního dohledu nad technologickým sektorem. Šéf společnosti Nvidia Jensen Huang absolvoval klíčové slyšení v americkém Senátu, kde čelil ostrým otázkám zákonodárců ohledně dominance v dodavatelském řetězci umělé inteligence a geopolitických vazeb. Tato událost přichází v době, kdy investoři přehodnocují valuace polovodičových firem vůči makroekonomickým rizikům a pevným sazbám na dluhopisovém trhu.",
+      "Zatímco Nasdaq 100 v předchozí seanci odepsal zisky díky silné poptávce po technologických titulech a připsal si +0,89 %, širší trh zůstává nervózní. Výnos 10letých amerických státních dluhopisů setrvává na hladině 5,08 %, což nadále vytváří tlak na diskontní sazby budoucích peněžních toků technologických lídrů. Investoři navíc vyhlížejí páteční klíčovou zprávu z amerického trhu práce (Non-Farm Payrolls), která rozhodne o dalším postupu Fedu.",
+      "Současná dynamika ukazuje na rotaci kapitálu a rostoucí volatilitu v AI ekosystému. Zatímco firmy jako Nvidia a Microsoft čelí politickému a tržnímu tlaku, segment energetické infrastruktury určené pro datová centra, zastoupený společnostmi jako Vistra a Constellation Energy, nadále přitahuje masivní kapitál díky novým infrastrukturálním dohodám v hodnotě miliard dolarů."
+    ],
+    "second_order_effects": [
+      "Zvýšená regulatorní kontrola v Senátu může zpomalit schvalování akvizic a mezinárodních partnerství v polovodičovém sektoru.",
+      "Vysoké sazby (US10Y na 5,08 %) nutí fondy přehodnocovat rizikovou prémii růstových technologických akcií.",
+      "Masivní investice do energetiky pro datová centra (VST, CEG) stabilizují dodavatelský řetězec AI navzdory softwarovým a hardwarovým korekcím."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "VST",
+      "CEG"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Polovodiče",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Slyšení",
+      "headline": "Jensen Huang čelil kritice v americkém Senátu ohledně pozice AI ekosystému",
+      "analysis": "Šéf Nvidie Jensen Huang musel během slyšení v Senátu obhajovat obchodní praktiky a vliv společnosti na globální dodavatelské řetězce v oblasti umělé inteligence. Akcie v reakci na geopolitický a politický tlak oslabily o 0,76 % na 150,57 USD. Trh začíná do cen započítávat vyšší politické riziko.",
+      "thesis_impact": "Zvýšená politická scrutiny představuje riziko pro budoucí marže a regulatorní schvalování expanze, což mírně oslabuje krátkodobou bullish tezi.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Strategická partnerství & M&A",
+      "headline": "Vistra a Diamondback Energy spojují síly v projektu AI napájení za 2,3 miliardy USD",
+      "analysis": "Společnost Vistra oznámila strategické partnerství s Diamondback Energy zaměřené na financování a výstavbu energetické infrastruktury v Texasu v hodnotě 2,3 miliardy USD. Projekt je klíčový pro zajištění stabilního napájení rostoucího počtu AI datových center v regionu.",
+      "thesis_impact": "Potvrzuje silnou pozici Vistry jako primárního dodavatele energie pro technologický sektor a podporuje dlouhodobou růstovou tezi.",
+      "sources": [
+        {
+          "name": "Financial Yahoo Energy",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-2-3b-171500913.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Polovodiče",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Tržní výkonnost & Poptávka",
+      "headline": "Micron roste na vlně poptávky po paměťových čipech pro AI",
+      "analysis": "Akcie Micronu posílily o 5,78 % na 761,10 USD poté, co analytici Bank of America potvrdili silnou poptávku po pamětech HBM bez známek ochlazení. Trh vnímá Micron jako jednoho z hlavních beneficiátů probíhajícího technologického cyklu.",
+      "thesis_impact": "Silná poptávka po paměťových čipech nadále drží Micron na pozici jednoho z nejvýkonnějších titulů S&P 500.",
+      "sources": [
+        {
+          "name": "Financial Yahoo Technology",
+          "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní korekce",
+      "headline": "Microsoft pod prodejním tlakem při konsolidaci cloudu",
+      "analysis": "Akcie Microsoftu klesly o 1,98 % na 467,11 USD v rámci širší sektorové korekce a tlaku na cloudové segmenty. Analytici Michaela Burryho však nadále řadí MSFT mezi své preferované cloudové picky před konkurencí.",
+      "thesis_impact": "Krátkodobá slabost odráží celkový pokles technologických gigantů, fundamentální pozice v cloudu a AI zůstává nedotčena.",
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Růstová rally",
+      "headline": "Constellation Energy těží z poptávki po bezuhlíkové energii pro AI",
+      "analysis": "Akcie CEG vzrostly o 0,90 % na 263,50 USD a nadále se drží nad 20denním klouzavým průměrem. Zájem o dlouhodobé smlouvy na dodávky elektřiny pro datová centra udržuje silný nákupní zájem.",
+      "thesis_impact": "Upevňuje pozici společnosti jako stabilního infrastrukturálního pilíře v AI éře.",
+      "sources": [
+        {
+          "name": "Financial Yahoo Energy",
+          "url": "https://finance.yahoo.com/energy/articles/why-constellation-energy-ceg-back-150943481.html"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Produktový vývoj",
+      "headline": "Google plánuje integraci osobních AI agentů do vyhledávání pro rok 2027",
+      "analysis": "Společnost oznámila přípravy na uvedení pokročilých osobních AI agentů, kteří budou schopni jednat jménem uživatelů. Akcie uzavřely téměř beze změny na 291,71 USD (+0,03 %).",
+      "thesis_impact": "Dlouhodobě posiluje pozici v oblasti spotřebitelské AI, bez okamžitého dopadu na nejbližší finanční výsledky.",
+      "sources": [
+        {
+          "name": "Financial Yahoo Technology",
+          "url": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Defenzivní obchodování",
+      "headline": "NextEra Energy stabilní při mírné volatilitě širšího trhu",
+      "analysis": "Akcie se obchodovaly bez výrazných změn na 87,44 USD (-0,03 %), podpořeny poptávkou po defenzivních aktivech v období zvýšené opatrnosti investorů vůči sazbám.",
+      "thesis_impact": "Slouží jako bezpečný přístav v portfoliích, bez silných nových fundamentálních impulzů.",
+      "sources": [
+        {
+          "name": "Financial Yahoo Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-rises-market-214501047.html"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Týdenní žádosti o podporu v nezaměstnanosti (Initial Jobless Claims)",
+        "importance": "High",
+        "consensus": "225 tis.",
+        "previous": "218 tis."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
