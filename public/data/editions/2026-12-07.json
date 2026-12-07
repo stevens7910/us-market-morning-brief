@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "edition_date": "2026-12-07",
+    "generated_at_cet": "18:10 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Technologický výprodej a obavy o paměťové čipy stahují Wall Street do defenzivy",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Ranní briefing: Trhy pod tlakem, technologický sektor oslabuje kvůli obavám z AI",
+    "top_bullets": [
+      "Nasdaq 100 poklesl o 1,65 % pod tíhou výprodejů v polovodičovém sektoru, kde Micron oslabil o 7,28 % a NVIDIA o 5,96 %.",
+      "Výnosy 10letých amerických dluhopisů se drží na 5,01 % při současném nárůstu indexu strachu VIX na 23,44 bodu (+8,17 %).",
+      "Investoři přehodnocují valuace v sektoru umělé inteligence a energetických dodávek pro datová centra v návaznosti na makroekonomický vývoj."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 224,58",
+      "change_pct": -0.99
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "26 450,85",
+      "change_pct": -1.65
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 509,59",
+      "change_pct": -0.49
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 739,44",
+      "change_pct": -1.21
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,01 %",
+      "change_bp": -1.0
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "23,44",
+      "change_pct": 8.17
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "104,67",
+      "change_pct": -0.22
+    }
+  ],
+  "lead_story": {
+    "title": "Technologický výprodej a obavy o paměťové čipy stahují Wall Street do defenzivy",
+    "summary_paragraphs": [
+      "Americké akciové trhy uzavřely poslední seanci hluboko v červených číslech, přičemž technologický index Nasdaq 100 oslabovaly silné prodejní tlaky v polovodičovém komplexu. Hlavním spouštěčem nervozity byl ostrý pokles akcií společnosti Micron Technology o 7,28 %, jenž následoval po analytickém varování před možnou normalizací poptávky po paměťových čipech a konci dosavadního cyklického vrcholu. Tyto obavy se okamžitě přelily do celého sektoru a těžce dolehly i na vlajkovou loď AI infrastruktury, společnost NVIDIA, která odepsala 5,96 %.",
+      "Současně na sentiment působí přetrvávající napětí na dluhopisovém trhu, kde výnos 10letých amerických státních dluhopisů setrvává na 5,01 %. Tento vysoký základní úrokový rámec nadále tlačí na diskontní sazby budoucích peněžních toků technologických gigantů a nutí institucionální investory k radikální revizi portfoliových rizik. Index volatility VIX vyskočil o 8,17 % na 23,44 bodu, což signalizuje rostoucí poptávku po zajišťovacích derivátech ze strany velkých fondů.",
+      "Energetické utility a dodavatelé zelené či jaderné energie určené pro hyperscalery, jako jsou Constellation Energy nebo Vistra, rovněž zaznamenali plošnou korekci. Trh začíná podrobněji kalkulovat s časovým horizontem realizace megawattových odběrných smluv pro datová centra a s rizikem, že kapitálové výdaje na AI infrastrukturu budou muset projít fází střízlivější návratnosti."
+    ],
+    "second_order_effects": [
+      "Vyšší riková prémie a růst VIX nad 23 bodů nutí systematické fondy (CTA a risk-parity strategie) k automatické redukci expozice v růstových segmentech.",
+      "Korekce v sektoru paměťových čipů přímo ohrožuje marže výrobců serverového hardwaru a vyvolává tlak na dodavatelský řetězec celého AI ekosystému.",
+      "Energetické utility čelí dočasnému přecenění multiplikátorů, jelikož investoři zohledňují delší horizonty reálného dodávkového napojení nových AI center."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "MSFT",
+      "GOOGL",
+      "CEG",
+      "VST"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Výsledky & Výhled",
+      "headline": "Micron klesá o 7,28 % po analytickém snížení doporučení a debatách o vrcholu cyklu pamětí",
+      "analysis": "Akcie Micronu propadly na 674,18 USD v důsledku obav z blížící se normalizace poptávky po paměťových čipech, přičemž Bernstein upozornil na cyklické ochlazení. Přesto institucionální fondy, jako je fond Jima Simonse, drží Micron jako klíčovou pozici a společnost se připravuje na spuštění masivního programu zpětného odkupu akcií až do výše 35 miliard USD.",
+      "thesis_impact": "Krátkodobá volatilita a obavy z vrcholu paměťového cyklu testují pevnost dlouhodobé investiční teze, avšak silná kapitálová návratnost skrze buybacky poskytuje akcii významný polštář.",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/07/micron-can-start-buying-back-up-to-35-billion-of-stock-on-wednesday/"
+        },
+        {
+          "name": "TIKR / Yahoo Finance",
+          "url": "https://www.tikr.com/blog/intel-falls-4-nvidia-down-6-as-micron-downgrade-drag-chip-stocks-bernstein-sees-memory-normalization?ref=yahoofinance&tlnk=yf-261207-pvmh3r8c&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Trh",
+      "headline": "NVIDIA oslabuje o 5,96 % pod tlakem celkového sektoru a po mediálních zprávách o administrativních problémech",
+      "analysis": "Akcie NVIDIA uzavřely na 130,54 USD v rámci silného plošného výprodeje v technologickém sektoru. Trh vstřebává jak širší makroekonomickou nervozitu ohledně sazeb, tak diskuse o udržitelnosti masivních investic hyperscalerů do AI infrastruktury.",
+      "thesis_impact": "Fundamentální poptávka po GPU čipech zůstává robustní, avšak krátkodobé sentimentální šumy a vysoká valuace vystavují titul zvýšené korekci.",
+      "sources": [
+        {
+          "name": "CNBC Markets",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/07/nvidia-just-missed-an-sec-filing-deadline-for-the-first-time-in-20-years-what-it-revealed-is-even-more-troubling/"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový vývoj",
+      "headline": "Constellation Energy klesá o 2,38 %, trh vyhodnocuje časový horizont jaderných dodávek",
+      "analysis": "Akcie CEG oslabily na 242,15 USD. Přestože poptávka hyperscalerů po jaderné energii zůstává silná, investoři berou v úvahu fakt, že první reálné dodávky elektřiny z nových kontraktů (včetně nedávné dohody s Googlem) začnou proudit až za několik let.",
+      "thesis_impact": "Dlouhodobá teze dodávek bezuhlíkové energie pro datová centra je neotřesitelná, ale krátkodobá valuace reflektuje zpožděný náběh tržeb.",
+      "sources": [
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/stock/ceg/articles/631858/why-did-constellation-energy-stock-fall/2026-12-07"
+        },
+        {
+          "name": "Yahoo Finance Energy",
+          "url": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový vývoj",
+      "headline": "Vistra korigují o 2,82 % při celkovém poklesu energetických titulů",
+      "analysis": "Tituly Vistra uzavřely na 125,40 USD. Analytici BMO nedávno mírně upravili cílovou cenu na 190 USD, přičemž nadále vidí vysoký potenciál růstu opřený o silnou pozici na trhu s plynem a elektřinou pro průmyslové odběratele.",
+      "thesis_impact": "Sektor utility zůstává stabilním defenzivním prvkem, avšak podléhá krátkodobému tlaku ze strany rostoucích dluhopisových výnosů.",
+      "sources": [
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/bmo-cut-vistra-target-to-190-from-196-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261206-8hrx6rj5&.tsrc=rss"
+        },
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/stock/vst/articles/631751/could-cheap-vistra-stock-belong-in-your-portfolio/2026-12-07"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Strategický vývoj",
+      "headline": "Microsoft roste o 0,51 % navzdory širšímu výprodeji, CEO Nadella klade důraz na ekonomickou udržitelnost AI",
+      "analysis": "Microsoft vzdoroval tržnímu tlaku a uzavřel mírně v plusu na 452,30 USD. Vedení společnosti zdůrazňuje, že další fází rozvoje umělé inteligence je zajištění její ekonomické životaschopnosti pro podnikové zákazníky, čímž reaguje na rostoucí dotazy ohledně monetizace investic do OpenAI a cloudové infrastruktury.",
+      "thesis_impact": "Silná diverzifikace a enterprise klientela poskytují Microsoftu stabilní ochranu proti sektorovým výkyvům.",
+      "sources": [
+        {
+          "name": "Proactive Investors",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103080/nadella-says-ai-s-next-frontier-is-making-intelligence-economically-viable-1103080.html"
+        },
+        {
+          "name": "Yahoo Finance Technology",
+          "url": "https://finance.yahoo.com/technology/ai/articles/accelerating-demand-across-enterprise-ai-161747472.html"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Ekosystém & AI",
+      "headline": "Alphabet zpevňuje o 1,22 % díky pokračující expanzi AI ekosystému a cloudových partnerství",
+      "analysis": "Akcie GOOGL se posunuly na 288,86 USD. Společnost profituje z širšího přijetí custom AI akcelerátorů a integrace svých modelů do globálních technologických platforem, což posiluje její pozici v podnikovém segmentu.",
+      "thesis_impact": "Silná bilance a diverzifikované příjmy z reklamy i cloudu nadále podporují pozitivní investiční tezi.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/linux-foundation-announces-intent-launch-170000814.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Rutinní kontext",
+      "headline": "NextEra Energy mírně oslabuje o 0,38 % v souladu s širším poklesem sektorových jmen",
+      "analysis": "Akcie NEE uzavřely na 87,11 USD. Titul nadále těží z dlouhodobých trendů modernizace americké rozvodné sítě a reforem povolování energetických projektů, bez specifických nových korporátních zpráv.",
+      "thesis_impact": "Stabilní dlouhodobý defenzivní titul bez nutnosti okamžitých změn v alokační tezi.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Energy",
+          "url": "https://finance.yahoo.com/energy/articles/3-us-grid-stocks-investors-200908351.html"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Zveřejnění měsíčních dat z amerického trhu práce (Non-Farm Payrolls)",
+        "importance": "High",
+        "consensus": "165 tis.",
+        "previous": "142 tis."
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Tovární objednávky (Factory Orders)",
+        "importance": "Medium",
+        "consensus": "+0,4 %",
+        "previous": "-0,8 %"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

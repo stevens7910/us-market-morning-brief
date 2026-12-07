@@ -1,5 +1,19 @@
 [
   {
+    "edition_date": "2026-12-07",
+    "headline": "Technologický výprodej a obavy o paměťové čipy stahují Wall Street do defenzivy",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "MSFT",
+      "GOOGL",
+      "CEG",
+      "VST"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-04",
     "headline": "Regulační vichřice nad polovodiči: Jensen Huang v Senátu a rostoucí tlak na technologické giganty",
     "market_regime": "Cautious / Rates-Driven",
