@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "edition_date": "2026-12-08",
+    "generated_at_cet": "17:50 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Wall Street pod březnovou hrozbou sazeb a geopolitickým napětím kolem AI",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Obezřetnost na Wall Street: Sazby pod tlakem, Nvidia čelí vyšetřování DOJ",
+    "top_bullets": [
+      "Dow Jones klesl již čtvrtou seanci v řadě v důsledku obav z blížícího se zasedání Fedu a přetrvávajících inflačních tlaků.",
+      "Americké ministerstvo spravedlnosti obvinilo šéfa spojeného subjektu z diverzifikace čipů NVIDIA do Číny.",
+      "Výnosy 10letých amerických dluhopisů klesly o 2,9 bazického bodu na 4,97 %, přičemž akciový trh vykazuje podobnosti s prosincem 2018."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 222,17",
+      "change_pct": -0.01
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "26 524,98",
+      "change_pct": 0.27
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 431,43",
+      "change_pct": 0.02
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 704,55",
+      "change_pct": -0.76
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,97 %",
+      "change_bp": -2.9
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "23,16",
+      "change_pct": -0.43
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "104,69",
+      "change_pct": 0.05
+    }
+  ],
+  "lead_story": {
+    "title": "Wall Street pod březnovou hrozbou sazeb a geopolitickým napětím kolem AI",
+    "summary_paragraphs": [
+      "Americké akciové trhy zahajují týden ve znamení hluboké nervozity. Index S&P 500 se na úrovni 7 222,17 bodu téměř nepohnul (-0,01 %), avšak pod povrchem dochází k výrazné rotaci kapitálu. Investoři s napětím vyhlížejí nadcházející kroky Federálního rezervního systému, přičemž nové průzkumy naznačují, že po očekávaném prosincovém snížení či pauze by se mohly objevit další obavy z inflace vynucující si nové utahování měnové politiky na jaře 2026.",
+      "K nervozitě přispívá i narůstající regulační tlak na technologické giganty. Ministerstvo spravedlnosti USA (DOJ) otevřelo novou frontu v oblasti exportních kontrol, když obvinilo šéfa spojeného s technologickým sektorem z nelegálního odklonu pokročilých akcelerátorů NVIDIA do Číny. Současně Evropská komise zostřuje postoj vůči cloudovým gigantům v rámci pravidel o digitálních strážcích.",
+      "Výnosy 10letých amerických státních dluhopisů (US10Y) mírně ustoupily na 4,97 % (-2,9 bp), avšak úrokové sazby nadále svazují valuace růstových společností. Tržní šrumec doplňují varování analytiků z JPMorgan ohledně přetrvávajících rizik v AI sektoru a srovnávání současné nálady s turbulentním koncem roku 2018."
+    ],
+    "second_order_effects": [
+      "Přísnější prosazování exportních kontrol a vyšetřování kolem čipů NVDA zvyšují compliance náklady pro celý polovodičový sektor.",
+      "Pokles výnosů dluhopisů na 4,97 % mírně ulevil utilitám a dividendovým titulům, ale investoři zůstávají vůči energetickému sektoru kvůli tarifním otázkám obezřetní.",
+      "Zvýšený tlak regulačních orgánů v EU na Amazon a Microsoft ohledně gatekeeper pravidel komplikuje monetizaci cloudových investic."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU",
+      "CEG"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Geopolitika",
+      "headline": "DOJ obvinilo šéfa v kauze diverzifikace čipů do Číny",
+      "analysis": "Americké ministerstvo spravedlnosti obvinilo výkonného ředitele spojeného s firmou Megaspeed ze spiknutí za účelem obcházení exportních restrikcí a diverzifikace technologií NVIDIA do Číny. Zpráva vyvolala obavy z přísnějšího vládního dohledu nad distribučními řetězci AI akcelerátorů.",
+      "thesis_impact": "Riziko exekučních sankcí a přísnějších exportních pravidel představuje hrozbu pro marže a růstovou tezi v regionu APAC.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        },
+        {
+          "name": "Investing.com US Markets",
+          "url": "https://www.investing.com/news/stock-market-news/doj-accuses-megaspeed-associate-diverting-nvidia-ai-chips-to-china--ap-5074256"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Cloud",
+      "headline": "Evropská komise zařadila Microsoft Cloud pod přísná pravidla Big Tech",
+      "analysis": "Microsoft byl společně s Amazonem formálně vyzván k plnění přísných evropských pravidel pro digitální strážce (Gatekeeper rules). Současně se na trhu objevují zprávy o zpoždění některých neocloudových projektů, což vytváří tlak na návratnost kapitálu investovaného do infrastruktury.",
+      "thesis_impact": "Regulační zátěž v EU a mírné skluzové tendence v dodavatelských řetězcích datových center zatěžují krátkodobý výhled cloudové divize.",
+      "sources": [
+        {
+          "name": "Investing.com US Markets",
+          "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750"
+        },
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/neocloud-projects-have-lipped-microsoft-has-a-17-4-billion-nebius-contract-riding-on-them?ref=yahoofinance&tlnk=yf-261208-h847q7hr&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Neutral",
+      "event_type": "Tržní sentiment & Buyback",
+      "headline": "Analytici debatují o historickém programu zpětného odkupu akcií",
+      "analysis": "Micron se připravuje na masivní program odkupu akcií, avšak část trhu a analytici vyjadřují skepsi ohledně načasování v prostředí zpomalujících revizí zisků v paměťovém segmentu. Stifel a Bernstein nedávno snížili cílové ceny.",
+      "thesis_impact": "Přestože fundamentální poptávka po HBM pamětích trvá, opatrnost Wall Street vůči cyklickému vrcholu paměťového obchodu drží akcie pod tlakem.",
+      "sources": [
+        {
+          "name": "MarketWatch Top Stories",
+          "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/why-stifel-bernstein-both-slashed-their-micron-price-targets-140632104.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "M&A & Dohody",
+      "headline": "Dohoda s Dominion Energy o ukončení jaderného příplatku",
+      "analysis": "NextEra Energy a Dominion Energy dosáhly dohody v Jižní Karolíně, která po uzavření navrhované fúze ukončí dřívější jaderný příplatek a stabilizuje regulační prostředí pro spotřebitele i investory.",
+      "thesis_impact": "Odstranění starých regulatorních zátěží posiluje predikovatelnost peněžních toků spojeného energetického obra.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-sign-deal-152909588.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Sektorová poptávka",
+      "headline": "Silná pozice na trhu jaderných dodávek pro hyperscalery",
+      "analysis": "Trh s jadernými dodávkami pro hyperscalery vykazuje silný růstový potenciál, přičemž Constellation Energy drží spolu s PSEG většinu zbývající volné nabídky bezemisní energie.",
+      "thesis_impact": "Dlouhodobé smlouvy o odběru energie s technologickými giganty poskytují pevnou ochranu proti inflačním výkyvům sazeb.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/u-hyperscaler-nuclear-offtake-market-153500102.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Zájem investorů přetrvává v kontextu energetické transformace",
+      "analysis": "Vistra těží z pokračujícího zájmu o flexibilní energetické zdroje a rozvoj solárních iniciativ, bez výrazných specifických korporátních zpráv v posledních 24 hodinách.",
+      "thesis_impact": "Stabilní pozice v rámci energetického přechodu bez okamžitého katalyzátoru pro změnu investiční teze.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-behind-fresh-attention-121045579.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Akcie sledují širší technologický sentiment a tlak na AI valuace",
+      "analysis": "Alphabet čelí stejným makroekonomickým vlivům jako zbyte Velkého techu, přičemž pozornost investorů se soustředí na efektivitu kapitalizace kapitálových výdajů do AI infrastruktury.",
+      "thesis_impact": "Absence nových fundamentálních zpráv v nejbližším okně ponechává akcie v závislosti na širším indexovém sentimentu.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fund-remains-bullish-micron-mu-160704896.html?.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index spotřebitelských cen (CPI - prosinec)",
+        "importance": "High",
+        "consensus": "2,7 %",
+        "previous": "2,6 %"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Velkoobchodní zásoby (Wholesale Inventories)",
+        "importance": "Medium",
+        "consensus": "0,2 %",
+        "previous": "0,1 %"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

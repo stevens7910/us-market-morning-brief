@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-08",
+    "headline": "Wall Street pod březnovou hrozbou sazeb a geopolitickým napětím kolem AI",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU",
+      "CEG"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-07",
     "headline": "Technologický výprodej a obavy o paměťové čipy stahují Wall Street do defenzivy",
     "market_regime": "Cautious / Rates-Driven",
