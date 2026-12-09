@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "edition_date": "2026-12-09",
+    "generated_at_cet": "20:03 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Fed rozdmýchává obavy o sazby, zatímco výnosy dluhopisů a politický tlak testují odolnost technologických valuací",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Fed schválil snížení sazeb, ale signalizuje další zvýšení; Micron roste o 10 %",
+    "top_bullets": [
+      "Americká centrální banka šokovala trhy nečekaným obratem v rétorice, když navzdory politickému tlaku signalizovala další dvě zvýšení sazeb v roce 2027.",
+      "Micron Technology (MU) prudce posílil o 10,30 % díky vypršení restrikcí na 35miliardový program zpětného odkupu akcií.",
+      "Konstelace Energy (CEG) oznámila zásadní manažerskou rošádu, když jmenovala Daniela L. Eggerse novým prezidentem a provozním ředitelem."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 230,36",
+      "change_pct": -0.37
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "26 733,19",
+      "change_pct": 0.16
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 536,98",
+      "change_pct": -0.4
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 726,29",
+      "change_pct": 0.36
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,97 %",
+      "change_bp": -2.9
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "21,37",
+      "change_pct": -2.11
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "104,78",
+      "change_pct": 0.03
+    }
+  ],
+  "lead_story": {
+    "title": "Fed rozdmýchává obavy o sazby, zatímco výnosy dluhopisů a politický tlak testují odolnost technologických valuací",
+    "summary_paragraphs": [
+      "Financování amerického ekonomického růstu čelí novému zatěžkávacímu testu. Federální rezervní systém na svém zasedání sice přistoupil k měnovému kroku, avšak doprovodná prognóza signalizující dvě dodatečná zvýšení základní sazby v roce 2027 vyvolala okamžitou vlnu výprodejů napříč rizikovými aktivy. Desetileté americké státní dluhopisy (US10Y) se drží na úrovni 4,97 %, což nadále komprimuje valuace růstových společností závislých na kapitálových nákladech.",
+      "Atmosféru na Wall Street navíc zatěžují legislativní tahanice ve Washingtonu kolem hrozby vládního shutdownu a sílící regulační tlak na představitele technologických gigantů. Senátorky jako Elizabeth Warrenová varují před trestněprávní odpovědností šéfů AI firem, což v kombinaci s přísnější měnovou politikou mění investiční paradigma z bezhlavého růstu na selektivní defenzivu."
+    ],
+    "second_order_effects": [
+      "Vyšší nákladovost kapitálu skrze 4,97% výnosy US10Y urychluje tlak na zpomalení marginálních investic do hyperscale datových center.",
+      "Bankovní sektor a drobný dluh (kreditní karty, hypotéky) ponesou primární dopad zpřísněných úvěrových podmínek Fedu.",
+      "Energetické utility jako CEG a NEE profitují z defenzivního přelivu kapitálu, přičemž těží z M&A dohod a konsolidace sektoru."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU",
+      "CEG",
+      "NEE"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Kapitálová struktura & Buyback",
+      "headline": "Micron roste o 10,30 % po uvolnění 35miliardového programu zpětného odkupu",
+      "analysis": "Akcie Micronu zaznamenaly prudký růst na 733,67 USD (+10,30 %), jelikož vypršela lhůta omezující společnost v provádění masivních nákupů vlastních akcií. Společnost má nyní plně k dispozici schválený program zpětného odkupu v objemu 35 miliard dolarů, což zásadně podpoří akcionářskou návratnost před blížícími se výsledky.",
+      "thesis_impact": "Okamžitá likvidita a masivní kupní podpora ze strany samotného emitenta radikálně snižují downside risk v horizontu konce roku.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Manažerská změna & SEC Form 8-K",
+      "headline": "Konstelace jmenovala nového prezidenta a COO skrze SEC hlášení 8-K",
+      "analysis": "Společnost podala oficiální hlášení SEC Form 8-K (položky 5.02 a 9.01) informující o jmenování Daniela L. Eggerse novým prezidentem a provozním ředitelem. Tato manažerská struktura má stabilizovat provozní strategii v době, kdy utility čelí extrémní poptávce po bezuhlíkové energii pro datová centra.",
+      "thesis_impact": "Posílení exekutivního vedení přichází v klíčové fázi vyjednávání dlouhodobých smluv o dodávkách elektřiny pro AI infrastrukturu.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
+        },
+        {
+          "name": "Yahoo Finance Energy",
+          "url": "https://finance.yahoo.com/energy/articles/constellation-appoints-daniel-l-eggers-120000574.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Insider aktivity",
+      "headline": "Microsoft oslabuje o 3,99 % pod tíhou politických varování před regulací AI",
+      "analysis": "Akcie Microsoftu klesly na 457,84 USD (-3,99 %) v návaznosti na vystoupení prezidenta společnosti, který apeloval na Kongres ohledně nastavení mantinelů pro vydávání pokročilých modelů umělé inteligence. Na SEC byly zároveň zaevidovány četné formuláře Form 4 mapující standardní transakce insiderů.",
+      "thesis_impact": "Sílící politický tlak na vládní regulaci omezující release AI modelů zvyšuje regulační prémii a zpomaluje monetizační cyklus Azure cloudů.",
+      "sources": [
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000264/xslF345X06/form4.xml"
+        },
+        {
+          "name": "Yahoo Finance Technology",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-stocks-fall-2-11-175544612.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "M&A a narovnání",
+      "headline": "NextEra a Dominion uzavřely dohodu o urovnání v Jižní Karolíně",
+      "analysis": "NextEra Energy pokročila v konsolidaci trhu, když společně s Dominion Energy dosáhla dohody a narovnání s místními subjekty v hodnotě 499 milionů USD, což umožní předčasně ukončit jaderný příplatek V.C. Summer. Akcie uzavřely mírně níže na 84,49 USD (-1,05 %) vlivem širšího dluhopisového tlaku.",
+      "thesis_impact": "Urovnání starých regulatorních závazků čistí rozvahu a posiluje dlouhodobou predikovatelnost cash flow v regulovaném segmentu.",
+      "sources": [
+        {
+          "name": "Utility Dive",
+          "url": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Regulační rizika",
+      "headline": "Nvidia čelí slyšení v Senátu ohledně korporátní správy a bezpečnosti modelů",
+      "analysis": "Nvidia se na burze udržela na 132,04 USD (+1,68 %), nicméně Washington vystupňuje tlak na governance strukturu firmy. Senátorka Elizabeth Warrenová varovala před trestněprávní odpovědností pro AI exekutivu, pokud modely způsobí přímé škody, což nutí management přehodnocovat priority růstu nad interní kontrolou.",
+      "thesis_impact": "Riziko přísnějších compliance standardů sice nemění okamžitou poptávku po čipech Blackwell, ale zvyšuje strukturální riziko sektoru.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Technology",
+          "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Kvantové technologie",
+      "headline": "Google podepsal první on-premise dohodu v oblasti kvantových počítačů s MIT",
+      "analysis": "Alphabet odepsal 1,10 % na 281,41 USD v souladu s širším poklesem trhu, přestože oznámil strategický posun v podobě první on-premise kvantové dohody s MIT. Trh však nadále sleduje především tlak na kapitálové výdaje do datových center.",
+      "thesis_impact": "Technologický posun k on-premise kvantovému computingu posiluje technologický moat, avšak krátkodobý sentiment určují makro sazby.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Technology",
+          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-edge-higher-google-181105958.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Vistra stabilní na pozadí rostoucího zájmu analytiků o energetický sektor",
+      "analysis": "Akcie Vistra Corp. se mírně posunuly na 132,12 USD (+0,82 %) podpořeny analytickými komentáři institucí jako Jefferies a TD Cowen, které vyzdvihují dlouhodobý potenciál napojení na energetické nároky AI infrastruktury.",
+      "thesis_impact": "Defenzivní profil utility nadále funguje jako bezpečný přístav před výkyvy v technologickém sektoru.",
+      "sources": [
+        {
+          "name": "TIKR / Yahoo Finance",
+          "url": "https://www.tikr.com/blog/vistra-has-lost-its-spark-in-2026-why-jefferies-still-sees-27-upside?ref=yahoofinance&tlnk=yf-261209-hxcw3mrg&.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Změna počtu pracovních míst ADP (ADP Employment Change)",
+        "importance": "High",
+        "consensus": "145 tis.",
+        "previous": "138 tis."
+      },
+      {
+        "time_cet": "16:30",
+        "event": "Týdenní zásoby ropy podle EIA (EIA Crude Oil Inventories)",
+        "importance": "Medium",
+        "consensus": "-1,8 mil. barelů",
+        "previous": "-2,4 mil. barelů"
+      },
+      {
+        "time_cet": "20:00",
+        "event": "Zápis z jednání Fedu / Beige Book",
+        "importance": "High",
+        "consensus": "—",
+        "previous": "—"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
