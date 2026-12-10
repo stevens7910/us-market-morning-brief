@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "edition_date": "2026-12-10",
+    "generated_at_cet": "21:58 CET",
+    "market_regime": "Risk-Off / Rates-Driven",
+    "headline": "Tlak na technologický sektor sílí: Wall Street čelí hluboké korekci a obavám z financování neocloudů",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Výprodej AI sektorů, pokles indexů a slyšení Jensena Huanga v Kongresu",
+    "top_bullets": [
+      "S&P 500 se propadl o 2,90 % na 7 047,37 bodu, přičemž index VIX vyskočil o 22,96 % na 25,49 bodu v důsledku širšího výprodeje technologických aktiv.",
+      "Generální ředitel Nvidie Jensen Huang vystoupil v Kongresu, kde se omluvil a představil nové plánované opatření včetně pronájmu systémů namísto přímého prodeje.",
+      "Index spotřebitelských cen v USA za listopad ukázal meziroční inflaci na 3,7 %, což dále zvyšuje tlak na dluhopisový trh a výnosy."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 047,37",
+      "change_pct": -2.9
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "25 985,13",
+      "change_pct": -3.23
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "49 159,14",
+      "change_pct": -3.11
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 660,37",
+      "change_pct": -2.72
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,93 %",
+      "change_bp": -0.8
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "25,49",
+      "change_pct": 22.96
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "105,69",
+      "change_pct": 1.0
+    }
+  ],
+  "lead_story": {
+    "title": "Tlak na technologický sektor sílí: Wall Street čelí hluboké korekci a obavám z financování neocloudů",
+    "summary_paragraphs": [
+      "Americké akciové trhy zažily prudký výprodej, když hlavní index S&P 500 odepsal 2,90 % a uzavřel na 7 047,37 bodu. Ještě výraznější propad zaznamenal technologický Nasdaq 100, který ztratil 3,23 % na 25 985,13 bodu. Trh se potýká s kombinací přetrvávajících obav o inflaci, vysokých výnosů desetiletých dluhopisů a eskalující nervozity kolem udržitelnosti financování infrastruktury umělé inteligence.",
+      "Centrem pozornosti se stala společnost NVIDIA, jejíž šéf Jensen Huang čelil ostrým dotazům v americkém Kongresu ohledně pašování čipů do Číny a rizik spojených s financováním menších poskytovatelů cloudu. Reakce trhu na sebe nenechala dlouho čekat — akcie klesly o 5,71 % na 125,24 dolaru a stáhly s sebou celý ekosystém včetně dodavatelů a energetických firem zajišťujících napájení datových center.",
+      "Makroekonomický kalendář přitom investorům nepřinesl úlevu. Listopadová inflace s meziroční hodnotou 3,7 % a rostoucí rozpočtový deficifikát USA potvrzují, že Fed bude mít jen velmi omezený prostor pro uvolňování měnové politiky. Výnosy desetiletých vládních dluhopisů se drží na 4,93 %, což nadále drtí valuace růstových společností."
+    ],
+    "second_order_effects": [
+      "Růst výnosů dluhopisů a silný dolar (DXY na 105,69 bodu) vytvářejí tlak na kapitálovou náročnost energetických projektů pro AI datová centra.",
+      "Zpřísňování podmínek pro neocloudové partnery Nvidie ohrožuje růstové marže dodavatelů specializovaného hardwaru.",
+      "Vyšší volatilita vyvolává přesun kapitálu do defenzivních sektorů a hotovosti."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "CEG",
+      "VST",
+      "NEE"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Polovodiče",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Výsledkové riziko",
+      "headline": "Jensen Huang v Kongresu řešil pašování čipů a varoval před riziky financování neocloudů",
+      "analysis": "Jensen Huang vystoupil před Kongresem, kde čelil otázkám ohledně nelegálních dodávek čipů do Číny a oznámil plán přejít u vybraných systémů na model pronájmu namísto přímého prodeje. Společnost současně varovala před riziky spojenými s finanční stabilitou neocloudových zákazníků, což vyvolalo propad akcií o 5,71 % na 125,24 dolaru.",
+      "thesis_impact": "Zásadní narušení růstové teze postavené na bezvýhradném a bezrizikovém růstu poptávky po AI hardwaru a tlaku na marže.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Polovodiče",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Kapitálová struktura",
+      "headline": "Akcie Micronu rostou díky využitelnosti programu zpětného odkupu akcií v objemu 35,16 miliardy USD",
+      "analysis": "Zatímco zbytek polovodičového sektoru pod tlakem Nvidie oslaboval, Micron zaznamenal nárůst o 4 % na 708,14 dolaru. Trh pozitivně kvitoval fakt, že rozsáhlý program zpětného odkupu akcií v hodnotě 35,16 miliardy dolarů vstupuje do fáze plné využitelnosti.",
+      "thesis_impact": "Silná rozvaha a kapitálová návratnost akcionářům poskytují částečný polštář proti širšímu sektorovému výprodeji v AI řetězci.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-climb-4-35-200834201.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bearish",
+      "event_type": "Korporátní governance",
+      "headline": "Hlášení SEC 8-K odhaluje personální změny v managementu uprostřed poklesu akcií",
+      "analysis": "Společnost Constellation Energy podala oficiální hlášení SEC Form 8-K evidující změny ve vedení a související dokumentaci. Akcie mezitím pokračují v korekci a za poslední měsíc odepsaly zhruba 12 % v návaznosti na širší oslabení energetických titulů napojených na AI datová centra.",
+      "thesis_impact": "Dlouhodobá teze jaderných kontraktů pro datová centra zůstává platná, krátkodobě však trpí slabou tržní sentimentem vůči AI.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
+        },
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up?ref=yahoofinance&tlnk=yf-261210-8ww53v5q&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Korporátní událost",
+      "headline": "Regulační hlášení SEC 8-K potvrzuje výsledky hlasování akcionářů",
+      "analysis": "Microsoft zveřejnil výsledek hlasování akcionářů formou dokumentu 8-K (položka 5.07). Akcie klesly o 3,49 % na 441,93 dolaru v rámci plošného propadu technologických gigantů a obav z vysokých nákladů na AI modely.",
+      "thesis_impact": "Stabilní fundament, který však v prostředí rostoucích sazeb a výprodeje softwarového sektoru postrádá krátkodobý růstový impuls.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Pozornost poutají kvantové technologie a širší makroekonomický tlak na Big Tech",
+      "analysis": "Alphabet čelí tlaku v návaznosti na celkovou korekci trhu, přičemž jeho akcie oslabily o 3,64 % na 272,25 dolaru. Zprávy o pokroku v oblasti kvantových výpočtů mezitím mírně ustupují do pozadí před obavami z inflace a sazeb.",
+      "thesis_impact": "Silná pozice v reklamním byznysu a AI poskytuje oporu, ocenění však zůstává zranitelné vůči růstu dluhopisových výnosů.",
+      "sources": [
+        {
+          "name": "The Independent",
+          "url": "https://www.independent.co.uk/tech/quantum-computer-bitcoin-google-crypto-b3100510.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový vývoj",
+      "headline": "Utility pod tlakem kvůli korelaci s technologickým sektorem a sazbami",
+      "analysis": "Akcie Vistra Corp. ztratily 3,97 % a uzavřely na 131,60 dolaru. Pohyb je primárně odrazem širšího výprodeje energetických společností spojených s napájením AI center a růstu výnosů bezrizikových aktiv.",
+      "thesis_impact": "Dlouhodobá poptávka po elektřině pro datová centra zůstává silná, avšak valuace krátkodobě korelují s technologickým sektorem.",
+      "sources": [
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/stock/vst/articles/633573/what-must-be-true-to-buy-vistra-stock-now/2026-12-10?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "M&A kontext",
+      "headline": "Pokračující integrace a dohody kolem transakcí s Dominion Energy",
+      "analysis": "NextEra Energy klesla o 2,74 % na 82,58 dolaru. Společnost se nadále soustředí na dokončení fúzních dohod a rozvoj obnovitelných zdrojů, avšak čelí tlaku širšího poklesu na trzích.",
+      "thesis_impact": "Defenzivní charakter byznysu mírní dopady výprodeje, růst však brzdí vysoké úrokové sazby.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-expects-dominion-160702692.html?.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index spotřebitelských cen (CPI m/m)",
+        "importance": "High",
+        "consensus": "0,3 %",
+        "previous": "0,2 %"
+      },
+      {
+        "time_cet": "14:30",
+        "event": "Jádrový CPI (m/m)",
+        "importance": "High",
+        "consensus": "0,3 %",
+        "previous": "0,3 %"
+      },
+      {
+        "time_cet": "16:30",
+        "event": "Týdenní zásoby ropy EIA",
+        "importance": "Medium",
+        "consensus": "-1,8 mil.",
+        "previous": "-2,4 mil."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

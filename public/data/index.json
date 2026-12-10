@@ -1,5 +1,19 @@
 [
   {
+    "edition_date": "2026-12-10",
+    "headline": "Tlak na technologický sektor sílí: Wall Street čelí hluboké korekci a obavám z financování neocloudů",
+    "market_regime": "Risk-Off / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "CEG",
+      "VST",
+      "NEE"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-09",
     "headline": "Fed rozdmýchává obavy o sazby, zatímco výnosy dluhopisů a politický tlak testují odolnost technologických valuací",
     "market_regime": "Cautious / Rates-Driven",
