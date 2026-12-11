@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "edition_date": "2026-12-12",
+    "generated_at_cet": "00:54 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Technologický sektor mírně vydechl, zatímco politický tlak na polovodičové giganty roste",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Technologický odraz na Wall Street, Nvidia čelí politickému tlaku a Micron roste",
+    "top_bullets": [
+      "Nasdaq 100 posílil o 1,28 %, přičemž výnosy 10letých US dluhopisů klesly o 4,6 bazického bodu na 4,88 %.",
+      "Nvidia čelí zvýšenému regulatornímu a politickému tlaku kvůli návratu Jensena Huanga a změnám v distribuci čipů.",
+      "Micron Technology zaznamenal výrazný růst o 6,62 % díky rostoucím cenám pamětí DRAM a silné poptávce po HBM."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 066,17",
+      "change_pct": 0.28
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "26 312,85",
+      "change_pct": 1.28
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "48 993,88",
+      "change_pct": -0.31
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 646,16",
+      "change_pct": -0.26
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,88 %",
+      "change_bp": -4.6
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "23,25",
+      "change_pct": -11.36
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "105,49",
+      "change_pct": -0.17
+    }
+  ],
+  "lead_story": {
+    "title": "Technologický sektor mírně vydechl, zatímco politický tlak na polovodičové giganty roste",
+    "summary_paragraphs": [
+      "Zatímco závěr týdne přinesl na americké trhy úlevu v podobě růstu technologického indexu Nasdaq 100 o 1,28 % na 26 312,85 bodu, institucionální investoři nadále pečlivě vyhodnocují kumulující se regulatorní a politická rizika. Pokles výnosů desetiletých amerických vládních dluhopisů pod 4,90 % poskytl nezbytný prostor pro růst valuací v růstovém segmentu, avšak makroekonomická realita v podobě rostoucího rozpočtového deficitu USA a setrvačné inflace nadále udržuje trhy v defenzivním nastavení.",
+      "Pozornost trhu se vedle samotných makro dat upírá na fundamentální posuny v dodavatelských řetězcích polovodičů. Změny v tom, jak společnosti jako Nvidia distribuují své nejnovější čipy, vyvolávají otázky ohledně budoucí struktury marží a rychlosti příjmů. Současně se na povrch dostávají geopolitické a politické tlaky spojené s vlivem na vrcholové představitele technologických firem, což zvyšuje prémii za politické riziko v celém sektoru umělé inteligence."
+    ],
+    "second_order_effects": [
+      "Pokles výnosů dluhopisů krátkodobě stabilizuje kapitálové náklady pro kapitálově náročné projekty v oblasti AI infrastruktury a energetiky.",
+      "Zpřísňování dohledu nad dodavatelskými řetězci polovodičů zvyšuje tlak na provozní efektivitu alternativních dodavatelů pamětí a hardwaru."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "MSFT",
+      "GOOGL"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Polovodiče",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Geopolitika",
+      "headline": "Nvidia čelí zvýšenému dohledu SEC a politickému tlaku kolem vedení",
+      "analysis": "Regulátoři a média zvýšili pozornost vůči vládnímu vlivu a okolnostem kolem návratu Jensena Huanga. Současně společnost mění strategii dodávek svých nejnovějších čipů, což vyvolává obavy investorů z dopadů na budoucí výnosovou trajektorii a udržitelnost marží v dalším čtvrtletí.",
+      "thesis_impact": "Roucí regulatorní a politická rizika zvyšují volatilitu akcie a nutí k opatrnosti při oceňování dlouhodobého růstového potenciálu v AI segmentu.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+        },
+        {
+          "name": "MarketWatch Top Stories",
+          "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Polovodiče",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Cenotvorba & Marže",
+      "headline": "Růst cen DRAM o 20 % tlačí akcie Micronu vzhůru",
+      "analysis": "Zprávy o tom, že Samsung a další výrobci zvedli kontraktní ceny DRAM pamětí pro čtvrté čtvrtletí přibližně o 20 %, podpořily silnou rally na akciích Micronu (+6,62 %). Generální ředitel navíc potvrdil, že poptávka po zakázkových HBM čipech generuje nadstandardní marže.",
+      "thesis_impact": "Silná cenová síla v segmentu pamětí potvrzuje, že cyklický vrchol paměťového trhu může nastat později, než někteří analytici původně předpokládali.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss"
+        },
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/samsung-reportedly-lifted-q4-dram-contract-prices-about-20-bernsteins-memory-peak-call-looks-early?ref=yahoofinance&tlnk=yf-261211-qrf84c6f&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Regulace",
+      "headline": "Azure jmenován evropským strážcem brány podle DMA",
+      "analysis": "Evropská komise oficiálně zařadila cloudovou platformu Azure pod přísnější režim regulace v rámci zákona o digitálních trzích (DMA). Společnost se tak potýká s dalším regulačním tlakem na starém kontinentu, přičemž akcie na burze oslabily o 0,38 %.",
+      "thesis_impact": "Regulace DMA přináší dodatečné compliance náklady a omezuje flexibilitu propojování cloudových služeb v EU, což mírně tlumí dlouhodobou tezi růstu marží v segmentu Intelligent Cloud.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-azure-named-eu-230840360.html?.tsrc=rss"
+        },
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/xslF345X06/form4.xml"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Alphabet čelí širšímu technologickému sentimentu",
+      "analysis": "Akcie GOOGL oslavily pokles o 1,15 % v návaznosti na širší sektorové obavy z konkurenčního tlaku v oblasti generativní AI, kde menší konkurenti získávají na dynamice. Žádné nové interní fundamentální zprávy nebyly reportovány.",
+      "thesis_impact": "Pozice společnosti v oblasti vyhledávání a cloudových služeb zůstává silná, ale trh nadále vyžaduje důkazy o monetizaci AI investic.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Energetické utility pokračují v korekci po předchozích ziscích",
+      "analysis": "Akcie CEG zaznamenaly pokles o 3,10 % vlivem vybírání zisků v sektoru energetiky. Dlouhodobé kontraktní zajištění pro napájení datových center nadále tvoří pevnou hodnotovou základnu.",
+      "thesis_impact": "Korekce nabízí atraktivnější vstupní úrovně pro investory sázícná na strukturální deficit energie pro AI infrastrukturu.",
+      "sources": [
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Vistra klesá o 4,69 % pod tlakem rotace kapitálu",
+      "analysis": "Sektor utilit čelil prodejnímu tlaku, přičemž Vistra ztratila 4,69 %. Fundamentální poptávka po stabilních dodávkách elektřiny pro technologický sektor však zůstává nedotčena.",
+      "thesis_impact": "Krátkodobá volatilita neodmyslitelně patří k růstovému profilu této utility, dlouhodobá tezi zůstává konstruktivní.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-still-looks-201702857.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "NextEra Energy koriguje o 2,90 %",
+      "analysis": "Pokles akcií o 2,90 % odráží celkový pokles v sektoru utilit a přecenění úrokových sazeb. Plánovaná integrace transakcí nadále podporuje dlouhodobý výhled růstu.",
+      "thesis_impact": "Stabilní dividendový profil a expanze v oblasti obnovitelných zdrojů chrání investiční tezi před hlubšími propady.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-expects-dominion-160702692.html?.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index výrobních cen (PPI - meziměsíčně)",
+        "importance": "High",
+        "consensus": "0,2 %",
+        "previous": "0,1 %"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Spotřebitelská důvěra University of Michigan (předběžná)",
+        "importance": "Medium",
+        "consensus": "72,5",
+        "previous": "71,8"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

@@ -1,5 +1,17 @@
 [
   {
+    "edition_date": "2026-12-12",
+    "headline": "Technologický sektor mírně vydechl, zatímco politický tlak na polovodičové giganty roste",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "MSFT",
+      "GOOGL"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-11",
     "headline": "Hluboký výprodej na Wall Street: Úrokové obavy a regulace polovodičů drtí technologické giganty",
     "market_regime": "Cautious / Rates-Driven",
