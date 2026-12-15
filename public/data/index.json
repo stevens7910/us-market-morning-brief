@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-15",
+    "headline": "Oracle mění pravidla hry pro AI trade: Silný cloudový růst testuje odolnost polovodičového sektoru",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "MU",
+      "CEG",
+      "VST"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-14",
     "headline": "Tržní korekce naráží na kritický zlom: Výnosy dluhopisů a financování infrastruktury zkouší nervy investorů",
     "market_regime": "Cautious / Rates-Driven",

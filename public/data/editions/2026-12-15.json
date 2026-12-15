@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "edition_date": "2026-12-15",
+    "generated_at_cet": "03:38 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Oracle mění pravidla hry pro AI trade: Silný cloudový růst testuje odolnost polovodičového sektoru",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Oracle výsledky a slabší Čína stahují trhy, výnosy 10Y UST klesají na 4,86 %",
+    "top_bullets": [
+      "S&P 500 uzavřel o 1,15 % níže na 6 984,58 bodu, zatímco VIX vyskočil o 5,85 % na 24,61 bodu kvůli obavám z financování AI infrastruktury.",
+      "Oracle reportoval silný 80% růst cloudových příjmů, což přináší fundamentální vzpruhu pro nadcházející výsledky Micronu.",
+      "Čínská ekonomika v listopadu zklamala slabšími maloobchodními daty, což zvyšuje tlak na globální cyklickou poptávku."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "6 984,58",
+      "change_pct": -1.15
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "25 951,63",
+      "change_pct": -1.37
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "48 499,55",
+      "change_pct": -1.01
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 620,58",
+      "change_pct": -0.97
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,86 %",
+      "change_bp": -2.4
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "24,61",
+      "change_pct": 5.85
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "105,95",
+      "change_pct": 0.42
+    }
+  ],
+  "lead_story": {
+    "title": "Oracle mění pravidla hry pro AI trade: Silný cloudový růst testuje odolnost polovodičového sektoru",
+    "summary_paragraphs": [
+      "Včerejší seance na Wall Street přinesla hlubší plošnou korekci, v jejímž rámci index S&P 500 odepsal 1,15 % na 6 984,58 bodu a technologický Nasdaq 100 poklesl o 1,37 % na 25 951,63 bodu. Trhy se nadále potýkají s nervozitou ohledně udržitelnosti kapitálových výdajů na umělou inteligenci a náročnosti financování masivních datových center.",
+      "Záchytným bodem pro sentiment se však staly pozdní výsledky společnosti Oracle, která zarazila obavy z ochlazování poptávky po výpočetním výkonu. Cloudové příjmy Oracle explukovaly o 80 %, což okamžitě rezonovalo napříč polovodičovým sektorem a poskytlo nezbytnou vzpruhu před blížícím se kvartálním reportem Micronu.",
+      "Makroekonomický kontext mezitím dál komplikují slabší listopadová data z Číny a rostoucí inflace v Indii (6,17 %), která udržují globální dluhopisové výnosy na zvýšených úrovních. Výnos amerických desetiletých dluhopisů (US10Y) se ustálil na 4,86 %, přičemž index dolaru DXY mírně posílil na 105,95 bodu."
+    ],
+    "second_order_effects": [
+      "Zvýšená poptávka po cloudu u Oracle signalizuje, že poptávka po GPU a paměťových čipech (HBM) zůstává robustní navzdory obavám o financování ze strany technologických gigantů.",
+      "Růst VIX na 24,61 bodu nutí institucionální investory k přecenění rizikových prémií a k rotaci do defenzivních sektorů, jako jsou utility (CEG, VST).",
+      "Slabší čínská data zvyšují tlak na marže globálních exportérů a surovinových trhů."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "MU",
+      "CEG",
+      "VST"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Výsledky & Výhled",
+      "headline": "Oracle výsledky zvyšují sázky před blížícím se středečním reportem Micronu",
+      "analysis": "Silné výsledky Oracle a 80% růst cloudových příjmů dokázaly zmírnit obavy trhu z nasycení poptávky po AI infrastruktuře. CEO Micronu navíc nedávno zdůraznil, že umělá inteligence spěje k reflexivnímu sebezlepšování, což drží poptávku po pokročilých paměťových čipech HBM na extrémně vysoké úrovni. Analytici z Wall Street nadále drží vysoké cílové ceny.",
+      "thesis_impact": "Pozitivní signál z cloudu bezprostředně snižuje riziko zklamání v nadcházejících výsledcích Micronu a posiluje naši býčí tezi.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Neutral",
+      "event_type": "Tržní šum & Sektorový vývoj",
+      "headline": "Akcie pod tlakem širší korekce trhu navzdory silným fundamentům v datových centrech",
+      "analysis": "Akcie NVDA včera oslabily o 3,07 % na 123,62 USD v rámci plošného výprodeje technologického sektoru a obav ohledně financování kapitálových výdajů. Zprávy o tom, že Oracle okamžitě absorboval opuštěné kapacity a GPU, však ukazují na pokračující hlad po hardwaru. Trh však nadále zohledňuje makroekonomickou nervozitu.",
+      "thesis_impact": "Krátkodobá cenová slabost představuje test psychologických podpor, avšak fundamentální poptávka po čipech Blackwell zůstává nedotčena.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss"
+        },
+        {
+          "name": "Yahoo Finance Technology",
+          "url": "https://finance.yahoo.com/technology/articles/oracle-said-immediately-sold-microsoft-010642371.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Sektorový vývoj",
+      "headline": "Utility těží z rotace kapitálu do defenzivních aktiv",
+      "analysis": "Akcie Constellation Energy posílily o 4,32 % na 235,70 USD, protože investoři hledají stabilní cash flow a energetické zajištění pro energeticky náročná datová centra. Strategie alokace kapitálu nadále přitahuje institucionální investory hledající útočiště před volatilitou v technologickém sektoru.",
+      "thesis_impact": "Silná výkonnost utility sektoru potvrzuje roli jaderné a bezuhlíkové energetiky jako klíčového pilíře AI éry.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cegs-capital-allocation-strategy-support-163800559.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Operativní aktualizace",
+      "headline": "Azure storage výpadek a interní přeskupování GPU vzbudily pozornost trhu",
+      "analysis": "Microsoft včera odepsal 2,66 % na 428,19 USD v důsledku zpráv o interní softwarové chybě způsobené výpadkem Azure storage a informací, že část dříve rezervovaných GPU kapacit byla rychle převzata konkurenčním Oraclem. Firma nadále masivně investuje do vlastní AI infrastruktury.",
+      "thesis_impact": "Krátkodobé provozní zádrhele nemění dlouhodobou tezi, ale zvyšují citlivost investorů na efektivitu cloudových investic.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Technology",
+          "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Bullish",
+      "event_type": "Sektorový kontext",
+      "headline": "Vistra pokračuje v růstovém trendu díky silné poptávce po power PPA",
+      "analysis": "Akcie VST připsaly 1,71 % na 127,60 USD podpořeny silným zájmem o dlouhodobé smlouvy na dodávky elektřiny pro datová centra. Valuace zůstává atraktivní v porovnání s rostoucí reálnou poptávkou.",
+      "thesis_impact": "Udržuje si pevnou pozici v defenzivním portfoliu s přímým napojením na růst AI.",
+      "sources": [
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/stock/vst/articles/634606/one-reason-vistra-stock-looks-better-than-its-price/2026-12-14?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Produktový vývoj",
+      "headline": "Alphabet přichází s redesignem AI agenta Gemini",
+      "analysis": "Google oznámil rozsáhlý redesign svého AI agenta Gemini, čímž reaguje na zostřenou konkurenci na poli konverzační umělé inteligence. Akcie korigovaly o 0,84 % na 266,59 USD v souladu s širším poklesem trhu.",
+      "thesis_impact": "Kontinuální inovace v AI posilují pozici ve vyhledávání, ale trh vyhlíží hmatatelnější monetizaci.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Dividendový kontext",
+      "headline": "Akcie stabilní při hodnocení dividendového výhledu",
+      "analysis": "NextEra Energy vzrostla o 0,30 % na 80,28 USD. Analytické zprávy poukazují na to, že akcie je po předchozích ziscích na svém férovém ocenění s ohledem na dividendový výhled.",
+      "thesis_impact": "Stabilní defenzivní prvek bez nutnosti okamžité revize investiční teze.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-looks-051125127.html?.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index výrobní aktivity Empire State (Empire State Manufacturing Index)",
+        "importance": "Medium",
+        "consensus": "-2,5",
+        "previous": "-4,1"
+      },
+      {
+        "time_cet": "15:15",
+        "event": "Průmyslová výroba (Industrial Production m/m)",
+        "importance": "High",
+        "consensus": "+0,2 %",
+        "previous": "-0,3 %"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
