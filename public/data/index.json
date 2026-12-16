@@ -1,5 +1,20 @@
 [
   {
+    "edition_date": "2026-12-16",
+    "headline": "Investoři do umělé inteligence čelí vystřízlivění: AI trade pod palbou kritiky a klesajících valuací",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU",
+      "CEG",
+      "VST",
+      "NEE"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-15",
     "headline": "Oracle mění pravidla hry pro AI trade: Silný cloudový růst testuje odolnost polovodičového sektoru",
     "market_regime": "Cautious / Rates-Driven",
