@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "edition_date": "2026-12-17",
+    "generated_at_cet": "12:44 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Geopolitika a čipová suverenita: Stín nad trhem před výsledky Micronu",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Micron earnings in focus as tech sector navigates geopolitical headwinds",
+    "top_bullets": [
+      "Micron Technology (MU) reports quarterly results today after market close; historical data suggests elevated volatility as the stock enters the print with an 8% gain.",
+      "Investor scrutiny shifts to Capitol Hill as Senate Banking Committee examines the effectiveness of US export controls regarding advanced AI chip shipments to China.",
+      "Market sentiment remains fragile with S&P 500 near key resistance, while US 10Y Treasury yields hover near 4,89 %, testing the limits of growth-heavy valuations."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "6 974,08",
+      "change_pct": 1.17
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "26 252,68",
+      "change_pct": 2.04
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "47 916,42",
+      "change_pct": 0.43
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 606,77",
+      "change_pct": 0.82
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,89 %",
+      "change_bp": 5.6
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "22,13",
+      "change_pct": -6.9
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,28",
+      "change_pct": -0.32
+    }
+  ],
+  "lead_story": {
+    "title": "Geopolitika a čipová suverenita: Stín nad trhem před výsledky Micronu",
+    "summary_paragraphs": [
+      "Americké akciové trhy vstupují do dnešní seance s mírným optimismem, avšak pod povrchem sílí obavy z politizace technologického sektoru. Středem pozornosti je dnes Micron Technology, jehož kvartální výsledky budou klíčovým indikátorem zdraví polovodičového cyklu po varováních o zpomalení poptávky v oblasti AI infrastruktury.",
+      "Politický tlak na technologické giganty graduje. Senátní výbor pro bankovnictví dnes griluje kandidáty na klíčové posty v otázce nedostatečné kontroly exportu pokročilých čipů do Číny. Tato rétorika, kombinovaná s novými regulatorními riziky, začíná vážně ohrožovat stávající investiční teze firem jako NVIDIA, které jsou v tomto konfliktu hlavními hráči.",
+      "Současné tržní prostředí je definováno soubojem mezi setrvačným technologickým optimismem a realitou vyšších sazeb, které ztěžují financování budoucích expanzí typu 'data center'. Investoři se nyní nacházejí v režimu extrémní citlivosti na jakýkoli signál o narušení dodavatelských řetězců nebo marginální pokles poptávky."
+    ],
+    "second_order_effects": [
+      "Možné zpřísnění exportních licencí pro čipy by okamžitě zvýšilo diskontní míru u společností závislých na asijských trzích.",
+      "Nárůst nákladů na kapitál v sektoru AI infrastruktury může vynutit konsolidaci menších hráčů a přehodnocení kapitálových výdajů u hypereškalátorů."
+    ],
+    "affected_tickers": [
+      "MU",
+      "NVDA",
+      "MSFT"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+      },
+      {
+        "name": "MarketWatch Analysis",
+        "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Neutral",
+      "event_type": "Výsledky & Výhled",
+      "headline": "Klíčový test polovodičového sektoru",
+      "analysis": "Micron reportuje výsledky dnes po uzavření trhu. Akcie vzrostly o 7,87 % v očekávání, ale historické vzorce varují, že v posledních pěti případech růstu před reportem následoval v den po výsledcích pokles. Trh bude sledovat zejména výhled poptávky pro HBM čipy v kontextu zpomalení kapitálových výdajů v AI.",
+      "thesis_impact": "Dnešní výsledek určí směr pro celý sektor polovodičů v krátkodobém horizontu.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Regulace",
+      "headline": "Capitol Hill stupňuje tlak na exportní politiku",
+      "analysis": "Společnost čelí silné kritice ze strany senátorů kvůli údajnému obcházení exportních omezení pro čipy do Číny. Tato politická rizika vytvářejí 'strop' pro další valuaci, zejména pokud se regulatorní prostředí změní v neprospěch technologických titánů.",
+      "thesis_impact": "Regulatorní rizika nyní převyšují fundamentální růstový potenciál.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+        },
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Korporátní governance",
+      "headline": "Insider aktivita v rámci standardní diverzifikace",
+      "analysis": "SEC podání Form 4 indikují transakce insiderů, které však nevykazují známky neobvyklé aktivity a spadají do kategorie rutinních portfoliových úprav.",
+      "thesis_impact": "Žádný bezprostřední dopad na investiční tezi; jde o šum.",
+      "sources": [
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/753308/000124075226000010/xslF345X06/form4.xml"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Zahájení slyšení v Senátu ohledně exportních kontrol (Chip Export Hearing)",
+        "importance": "High",
+        "consensus": "—",
+        "previous": "—"
+      }
+    ],
+    "watchlist_earnings": [
+      {
+        "ticker": "MU",
+        "timing": "Po uzavření (AMC)",
+        "eps_estimate": "$0,98"
+      }
+    ]
+  }
+}

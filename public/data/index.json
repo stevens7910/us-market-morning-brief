@@ -1,5 +1,16 @@
 [
   {
+    "edition_date": "2026-12-17",
+    "headline": "Geopolitika a čipová suverenita: Stín nad trhem před výsledky Micronu",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "MU",
+      "NVDA",
+      "MSFT"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-16",
     "headline": "Investoři do umělé inteligence čelí vystřízlivění: AI trade pod palbou kritiky a klesajících valuací",
     "market_regime": "Cautious / Rates-Driven",
