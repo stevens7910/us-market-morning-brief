@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-18",
+    "headline": "Stín Micronu nad sektorem polovodičů: Konec bezbřehého optimismu?",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "MU",
+      "NVDA",
+      "MSFT",
+      "CEG",
+      "VST"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-17",
     "headline": "Geopolitika a čipová suverenita: Stín nad trhem před výsledky Micronu",
     "market_regime": "Cautious / Rates-Driven",

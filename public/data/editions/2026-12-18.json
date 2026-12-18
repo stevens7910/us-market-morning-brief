@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "edition_date": "2026-12-18",
+    "generated_at_cet": "12:26 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Stín Micronu nad sektorem polovodičů: Konec bezbřehého optimismu?",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Micronův výhled zchladil euforii, trhy před víkendem pod tlakem",
+    "top_bullets": [
+      "Akcie Micronu klesají v reakci na slabší výhled a obavy z exportních omezení, což vyvolává širší prodejní tlak v technologickém sektoru.",
+      "Výnosy desetiletých dluhopisů USA se drží na 4,97 %, zatímco globální centrální banky pokračují v cyklu zvyšování sazeb, což tlumí valuace růstových akcií.",
+      "Ceny ropy Brent zůstávají zvýšené poblíž 90 USD za barel kvůli eskalaci konfliktu v Hormuzském průlivu, což zvyšuje inflační očekávání."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 196,60",
+      "change_pct": 3.19
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 406,29",
+      "change_pct": 4.39
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "48 973,79",
+      "change_pct": 2.21
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 667,86",
+      "change_pct": 2.34
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,97 %",
+      "change_bp": 7.6
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "20,86",
+      "change_pct": 2.36
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,11",
+      "change_pct": 0.06
+    }
+  ],
+  "lead_story": {
+    "title": "Stín Micronu nad sektorem polovodičů: Konec bezbřehého optimismu?",
+    "summary_paragraphs": [
+      "Trhy dnes ráno pociťují citelnou korekci v technologickém segmentu poté, co Micron Technology (MU) ve svém včerejším hlášení 8-K naznačil problémy s poptávkou v Číně a negativní dopady exportních restrikcí. Investoři, kteří byli v posledních týdnech svědky agresivní rally v AI sektoru, nyní přehodnocují své pozice v prostředí, kde se sliby o exponenciálním růstu střetávají s realitou dodavatelských řetězců.",
+      "Zatímco Nasdaq-100 včera posílil o 4,39 %, dnešní předobchodní fáze ukazuje jasné vyčerpání hybné síly. Micron, jakožto klíčový indikátor poptávky po paměťových čipech nezbytných pro datová centra, vyslal signál, že éra 'bezstarostných' výhledů pro výrobce čipů může být dočasně u konce.",
+      "Globální makroekonomické pozadí zůstává náročné – s výnosy 10letých dluhopisů blížících se psychologické hranici 5 % a centrálními bankami v Evropě pokračujícími v utahování měnové politiky, se investoři stále více zaměřují na reálnou návratnost investovaného kapitálu (ROIC) namísto pouhého růstového potenciálu."
+    ],
+    "second_order_effects": [
+      "Zvýšený tlak na dodavatele kritické infrastruktury a energetické utility jako CEG a VST, které těží z investic do AI, ale mohou být zasaženy celkovým poklesem risk-sentimentu.",
+      "Rotace kapitálu směrem k defenzivním titulům s vysokým free cash flow, pokud by se korekce v polovodičovém sektoru přelila do širšího indexu S&P 500."
+    ],
+    "affected_tickers": [
+      "MU",
+      "NVDA",
+      "MSFT",
+      "CEG",
+      "VST"
+    ],
+    "sources": [
+      {
+        "name": "SEC EDGAR 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+      },
+      {
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Výsledky & Výhled",
+      "headline": "Slabý výhled Micronu zasahuje trhy",
+      "analysis": "Společnost zveřejnila form 8-K indikující problémy v dodavatelském řetězci a slabší čínskou poptávku. Analytici reagují varováním, že období masivních překonávání odhadů může být u konce, což přímo zatěžuje momentum celého AI sektoru.",
+      "thesis_impact": "Krátkodobý medvědí signál pro celý sektor polovodičů; revize očekávání pro zbytek roku 2027.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Insider obchodování",
+      "headline": "Rutinní hlášení form 4",
+      "analysis": "Byla podána hlášení Form 4 týkající se interních transakcí s akciemi. Jedná se o standardní rutinní procesy bez materiálního dopadu na investiční tezi.",
+      "thesis_impact": "Žádný bezprostřední dopad na tržní ocenění; potvrzení kontinuity managementu.",
+      "sources": [
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Týdenní počet žádostí o podporu v nezaměstnanosti (Jobless Claims)",
+        "importance": "Medium",
+        "consensus": "225 000",
+        "previous": "224 000"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Index předstihových ekonomických ukazatelů (Leading Indicators)",
+        "importance": "Medium",
+        "consensus": "-0,2 %",
+        "previous": "-0,1 %"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
