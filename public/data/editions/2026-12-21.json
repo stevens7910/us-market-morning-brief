@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "edition_date": "2026-12-21",
+    "generated_at_cet": "14:08 CET",
+    "market_regime": "Selective Risk-On",
+    "headline": "Rok 2026 končí v silném býčím tempu, energetická infrastruktura a AI definují nová maxima",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Megacapy táhnou rally, Vistra oznamuje jadernou alianci s Amazonem",
+    "top_bullets": [
+      "Nasdaq 100 futures testují pětitýdenní maxima, hnány silnou poptávkou po polovodičích a megacapech před koncem roku.",
+      "Vistra (VST) podepsala strategickou dohodu s Amazonem a X-energy na rozvoj 960MW SMR jaderného projektu v Pensylvánii.",
+      "Výnosy 10letých amerických dluhopisů se drží na 4,98 %, zatímco trhy vyhlížejí svátečně zkrácený týden."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 301,33",
+      "change_pct": 1.46
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 826,76",
+      "change_pct": 1.53
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "49 574,63",
+      "change_pct": 1.23
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 687,17",
+      "change_pct": 0.72
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "4,98 %",
+      "change_bp": 0.8
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "17,37",
+      "change_pct": -0.12
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,13",
+      "change_pct": -0.15
+    }
+  ],
+  "lead_story": {
+    "title": "Rok 2026 končí v silném býčím tempu, energetická infrastruktura a AI definují nová maxima",
+    "summary_paragraphs": [
+      "Americké akciové trhyzahajují poslední plný týden roku 2026 na vlně pokračující rally, která v pátek posunula S&P 500 na 7 301,33 bodu (+1,46 %) a Nasdaq 100 na 27 826,76 bodu (+1,53 %). Investoři ignorují přetrvávající geopolitické napětí v Hormuzském průlivu i varování centrálních bank před setrvalými inflačními tlaky a soustředí se na silné výsledkové vyhlídky technologických lídrů pro rok 2027.",
+      "Pozornost se masivně přesouvá k průniku umělé inteligence a energetiky. Obří poptávka datových center po elektřině nutí technologické giganty k přímým investicím do jaderných zdrojů. Dnešní oznámení společnosti Vistra o gigantickém projektu SMR reaktorů s Amazonem potvrzuje, že energetický sektor se stává klíčovou růstovou složkou širší AI teze.",
+      "Zatímco výnosy 10letých amerických státních dluhopisů setrvávají na zvýšené úrovni 4,98 % (+0,8 bp), širší trh projevuje odolnost vůči sazbám. Růstové oceňování technologických titulů je nadále podporováno robustními maržemi, byť analytici varují před rostoucími náklady na kybernetickou bezpečnost a regulace vývozu čipů."
+    ],
+    "second_order_effects": [
+      "Vysoká poptávka po čisté baseload energiceticky zatěžuje distribuční sítě v regionu PJM, což tlačí ceny elektřiny pro průmyslové odběratele nahoru.",
+      "Růst nákladů na AI kybernetickou bezpečnost (varování Microsoftu) přinutí podniky realokovat IT rozpočty z diskrečního softwaru do specializované obrany.",
+      "S&P 500 indexové fondy čelí rostoucí koncentraci rizika kvůli dominanci několika megacapů a blížící se vlně penzijních rebalancí."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "VST",
+      "CEG",
+      "NEE",
+      "MU"
+    ],
+    "sources": [
+      {
+        "name": "CNBC — Stock Futures Climb",
+        "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "MarketWatch — Santa Claus Rally",
+        "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "M&A & Strategická aliance",
+      "headline": "Vistra a Amazon spojují síly v 960MW jaderném projektu v Pensylvánii",
+      "analysis": "Společnost Vistra oznámila ve spolupráci s Amazonem a X-energy plán na rozvoj pokročilého SMR (Small Modular Reactor) projektu o výkonu 960 MW v lokalitě Beaver Valley v regionu PJM. Oficiální SEC Form 8-K podaný 21. prosince potvrzuje materiální posun v monetizaci energetické infrastruktury pro AI datová centra. Tento krok upevňuje pozici VST jako klíčového dodavatele bezuhlíkové energie pro Big Tech.",
+      "thesis_impact": "Dohoda dramaticky posiluje dlouhodobou růstovou tezi Vistra jako primárního energetického partnera pro technologický sektor a ospravedlňuje prémiové valuace v sektoru utilit.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+        },
+        {
+          "name": "Yahoo Finance — Energy",
+          "url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Neutral",
+      "event_type": "Regulace & Kybernetická bezpečnost",
+      "headline": "CEO Satya Nadella varuje před 'trvalou daní' na kybernetickou bezpečnost v éře AI",
+      "analysis": "Satya Nadella o víkendu varoval, že rozmach generativní AI přináší exponenciální nárůst sofistikovaných kybernetických útoků, které mohou firmám uvalit permanentní finanční zátěž na obranu. Současně probíhají diskuse o nutnosti dřívějšího a levnějšího přístupu k bezpečnostním nástrojům. Microsoft nadále masivně investuje do zajištění energetických potřeb pro svá datová centra.",
+      "thesis_impact": "Zatímco poptávka po cloudových a AI službách zůstává silná, rostoucí náklady na bezpečnost a integraci mohou mírně tlačit na provozní marže v segmentu Azure.",
+      "sources": [
+        {
+          "name": "CNBC — Microsoft Cyberattacks",
+          "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Neutral",
+      "event_type": "Regulace & Governance",
+      "headline": "Americký senát schválil legislativu exportních kontrol, akcionáři tlačí na změny v governance",
+      "analysis": "Americký senát prošel novou legislativou o exportních kontrolách se zvláštním zřetelem na polovodiče Nvidia, což přichází v době zpráv o nepřímých prodejích čipů do jihovýchodní Asie vazbami na Čínu. Současně čelí management tlaku akcionářů na usnadnění odvolávání ředitelů a větší transparentnost v lobbingu. Akcie se drží na $141,22 (+2,50 %).",
+      "thesis_impact": "Regulační tlaky a geopolitické překážky zůstávají hlavním brzdným faktorem pro násobky ocenění, přestože poptávka po Blackwell architektuře zůstává na historických maximech.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+        },
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-shareholders-reportedly-push-for-easier-director-removal-greater-lobbying-disclosure-amid-board-scrutiny/cNdQei6Ra3w"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Tržní kontext & Valuace",
+      "headline": "Melius a Cantor Fitzgerald vyzdvihují silné cash flow a buybacky",
+      "analysis": "Analytici Melius (Ben Reitzes) poukazují na to, že nedávná autorizace zpětného odkupu akcií Micronu odpovídá zhruba čtyřem měsícům volného peněžního toku (FCF), což firmě dává obrovský prostor k akcionářským výnosům. Micron nadále tvoří významnou procentuální váhu růstu zisků v indexu S&P 500 díky vysokým cenám paměťových čipů HBM.",
+      "thesis_impact": "Navzdory nedávné volatilitě ($806,37, -6,22 %) zůstává fundamentální teze paměťového cyklu spojeného s AI robustní.",
+      "sources": [
+        {
+          "name": "TIKR / Yahoo Finance",
+          "url": "https://www.tikr.com/blog/microns-buyback-authorization-is-like-four-months-of-free-cash-flow-per-meliuss-ben-reitzes-it-can-afford-much-more"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Sektorový sentiment",
+      "headline": "Rally v jaderné energetice pokračuje v návaznosti na poptávku Big Tech",
+      "analysis": "Constellation Energy těží z extrémního zájmu investorů o stabilní dodávky bezuhlíkové energie pro datová centra. S růstem ceny akcií na $273,67 (+2,10 %) se CEG drží v čele sektorové performance po boku Vistry, přičemž trh oceňuje dlouhodobé PPA smlouvy s technologickými giganty.",
+      "thesis_impact": "Utility s jaderným portfoliem nadále fungují jako primární zajištění proti růstu energetické náročnosti AI infrastruktury.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — TIKR",
+          "url": "https://www.tikr.com/blog/constellation-energy-is-up-21-in-a-week-while-vistra-is-only-up-11-which-is-the-better-buy"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Partnerství s NowVertical a stabilní pozice před koncem roku",
+      "analysis": "Alphabet uzavřel partnerství s NowVertical ohledně AI řešení pro detekci podvodů (Atalaya), což mírně rozšiřuje monetizační záběr Google Cloud. Akcie se obchodují na $282,49 (+0,92 %) v rámci širšího technologického růstu bez specifických negativních šoků.",
+      "thesis_impact": "Rutinní technologické partnerství nemění hlavní investiční tezi založenou na reklamních příjmech a cloudové AI expanzi.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — Technology",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nowvertical-partners-google-cloud-launch-123000047.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Makro kontext",
+      "headline": "Defenzivní atraktivita v prostředí zvýšené inflace",
+      "analysis": "NextEra Energy ($82,24, +1,12 %) těží z poptávky po stabilních dividendových titulech v prostředí, kde investoři hledají ochranu před setrvalými inflačními tlaky. Pozice společnosti v oblasti obnovitelných zdrojů zůstává stabilní.",
+      "thesis_impact": "Stabilní defenzivní složka portfolia bez akutních katalyzátorů měnících krátkodobou valuaci.",
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/inflation-back-stocks-buy-for-2027-if-prices-rising-nee-wm-cost/"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index ekonomické aktivity Fed Chicago (Chicago Fed National Activity Index)",
+        "importance": "Low",
+        "consensus": "—",
+        "previous": "-0,15"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

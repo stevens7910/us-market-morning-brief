@@ -1,5 +1,19 @@
 [
   {
+    "edition_date": "2026-12-21",
+    "headline": "Rok 2026 končí v silném býčím tempu, energetická infrastruktura a AI definují nová maxima",
+    "market_regime": "Selective Risk-On",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "VST",
+      "CEG",
+      "NEE",
+      "MU"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-18",
     "headline": "Stín Micronu nad sektorem polovodičů: Konec bezbřehého optimismu?",
     "market_regime": "Cautious / Rates-Driven",
