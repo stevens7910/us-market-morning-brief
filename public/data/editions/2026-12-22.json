@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "edition_date": "2026-12-22",
+    "generated_at_cet": "13:46 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Regulační blesk z Washingtonu a 5% výnosy testují odolnost technologického rally",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Sněmovna schválila přísnější kontroly exportu čipů; výnosy 10Y drží nad 5 %",
+    "top_bullets": [
+      "Sněmovna reprezentantů schválila zákon rozšiřující exportní restrikce na pokročilé polovodiče, což sráží akcie NVIDIA a ASML v předobchodní fázi.",
+      "Vistra (VST) uzavřela masivní dvacetiletou jadernou dohodu s Amazonem na 1 872 MW, čímž akcie poskočily o +6,46 %.",
+      "Výnos amerických desetiletých dluhopisů (US10Y) setrvává na 5,01 % a trhy s napětím vyhlížejí blížící se inflační data."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 349,16",
+      "change_pct": 0.66
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 897,92",
+      "change_pct": 0.26
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "49 799,83",
+      "change_pct": 0.45
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 695,66",
+      "change_pct": 0.32
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,01 %",
+      "change_bp": 3.1
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "17,67",
+      "change_pct": 3.94
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,13",
+      "change_pct": -0.03
+    }
+  ],
+  "lead_story": {
+    "title": "Regulační blesk z Washingtonu a 5% výnosy testují odolnost technologického rally",
+    "summary_paragraphs": [
+      "Americké finanční trhy zahajují nový týden pod tlakem legislativní novely. Sněmovna reprezentantů schválila přísnější opatření na kontrolu exportu polovodičů (zákon Match Act), která cílí na další utažení technologických šroubů ve vztahu k Číně. Tento krok okamžitě vyvolal vlnu výprodejů napříč globálním sektorem čipů, přičemž v ohrožení jsou marže dodavatelů vybavení a předních designérů integrovaných obvodů.",
+      "Paralelně s regulatorním tlakem drží dluhopisový trh investory v šachu. Výnos 10letých amerických státních dluhopisů (US10Y) se pevně drží nad psychologickou hranicí 5,01 % (+3,1 bps). Tržní aktéři tak v reálném čase přehodnocují diskontní sazby budoucích cash-flow velkých technologických hráčů. Přetrvávající inflační tlaky spojené s masivními kapitálovými výdaji do umělé inteligence tak nadále přímo oponují uvolňování měnové politiky Fedu.",
+      "Zatímco polovodičový segment absorbuje regulatorní šok, energetický sektor zažívá pravý opak. Poptávka hyperscalerů po stabilních dodávkách bezuhlíkové energie zvedá akcie utilit na nové vrcholy. Důkazem je gigantická 20letá dohoda mezi Amazonem a společností Vistra na 1 872 MW z jaderných zdrojů, která ukazuje, že energetická infrastruktura se stává nejcennějším aktivem éry generativní AI."
+    ],
+    "second_order_effects": [
+      "Vyšší náklady na kapitál kvůli sazbám nad 5 % prodlužují návratnost investic do AI datových center, což nutí technologické giganty přehodnotit rozpočty na rok 2027.",
+      "Zpřísnění exportních kontrol přesouvá těžiště poptávky k lokálním americkým dodavatelům a posiluje strategickou roli jaderných utilit jako výhradního zdroje pro neocloudy.",
+      "Zvýšená volatilita v polovodičích stahuje dolů valuace firem závislých na asijském subdodavatelském řetězci."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "VST",
+      "CEG",
+      "MU",
+      "MSFT"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "M&A / Strategická smlouva",
+      "headline": "Vistra podepsala historickou 20letou jadernou smlouvu s Amazonem na 1 872 MW",
+      "analysis": "Společnost Vistra uzavřela klíčovou dohodu s Amazonem o dodávkách 1 872 MW z jaderných zdrojů na období 20 let. Oficiální SEC hlášení Form 8-K (položky 7.01 a 9.01) potvrzuje materialitu kontraktu, který katapultoval akcie o +6,46 % na $148,90 a upevnil pozici firmy v XLU ETF.",
+      "thesis_impact": "Dohoda dramaticky zvyšuje dlouhodobou predikovatelnost peněžních toků a posouvá Vistra do role primárního energetického pilíře pro AI infrastrukturu.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+        },
+        {
+          "name": "Yahoo Finance Energy",
+          "url": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Geopolitika",
+      "headline": "Schválení zákona Match Act ve Sněmovně zatěžuje polovodičový sektor",
+      "analysis": "Americká Sněmovna reprezentantů schválila balíček zpřísňující exportní kontroly polovodičů (Match Act), což vyvolalo pokles celého sektoru včetně NVDA (závěr $141,44, +0,16 %). Dodatečný tlak přinesly zprávy o krátkodobých spekulativních krocích velkých investorů.",
+      "thesis_impact": "Regulační riziko a zásahy do čínského trhu představují hlavní brzdu pro okamžitou expansi násobků ocenění, i přes robustní poptávku po akcelerátorech Blackwell.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "name": "MarketWatch Top Stories",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Analytická změna",
+      "headline": "Argus snižuje cílovou cenu o 300 USD, přesto vidí 50% růstový potenciál",
+      "analysis": "Společnost Argus revidovala cílovou cenu pro Micron (uzávěrka $800,00, -0,79 %), přičemž poukazuje na ochlazení poptávky v segmentech neocloudů v Jihovýchodní Asii. Bloomberg Intelligence současně upozorňuje, že expanze marží bude záviset na agresivních zpětných odkupech akcií.",
+      "thesis_impact": "Cyklus pamětí HBM zůstává silný, ale mírné zpomalení okrajových segmentů vyžaduje obezřetnost v načasování pozic.",
+      "sources": [
+        {
+          "name": "Yahoo Finance Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/argus-cuts-micron-stock-target-121627290.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Makroekonomický tlak & AI",
+      "headline": "Růst nákladů na AI infrastrukturu pod drobnohledem při 5% sazbách",
+      "analysis": "Microsoft (závěr $458,76, +1,46 %) čelí diskusím o vlivu masivních výdajů na inflaci a sazbami plynoucími z energeticky náročného budování datových center. Analytici však nadále vyzdvihují silný čtyřdenní nákupní momentum.",
+      "thesis_impact": "Dlouhodobá teze těží z monetizace Azure AI, ovšem vyšší úrokové sazby zvyšují tlak na efektivitu kapitalizace.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Investice & AI ekosystém",
+      "headline": "Podíly v Anthropic rostou na hodnotě, hlavní vyhledávání financuje AI build-out",
+      "analysis": "Alphabet (závěr $290,16, +2,72 %) těží z růstu hodnoty strategických investic do AI startupů, zatímco stabilní příjmy z tradičního vyhledávání pokrývají masivní kapitálové výdaje na vývoj modelů Claude a Gemini.",
+      "thesis_impact": "Silný reklamní segment nadále poskytuje bezpečný polštář pro financování agresivní transformace na AI.",
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/amazon-alphabet-anthropic-stakes-up-67-since-ipo-what-means-for-stocks/"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Sektorový sentiment",
+      "headline": "Projekt Atlas a poptávka po jaderné energii táhnou akcie k novým maximům",
+      "analysis": "Constellation Energy (závěr $280,73, +2,58 %) profituje z celkového boomu jaderných smluv v sektoru utilit, podpořeno BofA predikující další významný upside díky optimalizaci provozu jaderných elektráren.",
+      "thesis_impact": "Utility se definitivně transformují v růstové proxy aktivum spojené s technologickým sektorem.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/project-atlas-help-ceg-improve-154600485.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Valuační kontext",
+      "headline": "Defenzivní stabilita v prostředí inflačních tlaků",
+      "analysis": "NextEra Energy (závěr $82,23, -0,01 %) vykazuje stabilní obchodování, přičemž investoři zvažují její pozici vůči inflačním rizikům a konkurenci ze strany čistě jaderných hráčů.",
+      "thesis_impact": "Slouží jako bezpečný dividendový přístav, ovšem s nižší okamžitou provozní pákou na AI kontrakty než VST nebo CEG.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/utility-stocks-nee-duk-valuation-130957054.html"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Index cen osobních výdajů na spotřebu (PCE Price Index)",
+        "importance": "High",
+        "consensus": "—",
+        "previous": "—"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Prodeje nových domů (New Home Sales)",
+        "importance": "Medium",
+        "consensus": "—",
+        "previous": "—"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
