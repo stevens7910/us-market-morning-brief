@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-23",
+    "headline": "Washington zvažuje přitvrzení pravidel pro AI čipy, zatímco poptávka po datových centrech láme rekordy",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "VST",
+      "CEG"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-22",
     "headline": "Regulační blesk z Washingtonu a 5% výnosy testují odolnost technologického rally",
     "market_regime": "Cautious / Rates-Driven",
