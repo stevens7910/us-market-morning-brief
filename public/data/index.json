@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-24",
+    "headline": "Trhy otevírají zkrácenou štědrovečerní seanci s nadějí na sváteční rally, inflační tlaky však nutí k obezřetnosti",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "VST",
+      "CEG"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-23",
     "headline": "Washington zvažuje přitvrzení pravidel pro AI čipy, zatímco poptávka po datových centrech láme rekordy",
     "market_regime": "Cautious / Rates-Driven",

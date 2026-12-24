@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "edition_date": "2026-12-24",
+    "generated_at_cet": "13:34 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Trhy otevírají zkrácenou štědrovečerní seanci s nadějí na sváteční rally, inflační tlaky však nutí k obezřetnosti",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Sváteční seanci otevírají futures v plusu, trhy vyhlížejí Santa Rally",
+    "top_bullets": [
+      "Futures na americké indexy mírně rostou v předvečer zkrácené štědrovečerní seance.",
+      "Vistra (VST) táhne pozornost utilit díky dohodě s Amazonem na 960MW SMR projektu.",
+      "Výnosy 10letých dluhopisů setrvávají na 5,03 % po silnějších listopadových datech PCE."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 378,44",
+      "change_pct": 0.82
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 865,04",
+      "change_pct": 1.22
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 106,46",
+      "change_pct": 0.65
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 688,78",
+      "change_pct": 0.44
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,03 %",
+      "change_bp": 1.7
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "15,57",
+      "change_pct": -0.7
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,22",
+      "change_pct": -0.14
+    }
+  ],
+  "lead_story": {
+    "title": "Trhy otevírají zkrácenou štědrovečerní seanci s nadějí na sváteční rally, inflační tlaky však nutí k obezřetnosti",
+    "summary_paragraphs": [
+      "Americké akciové trhy vstupují do zkráceného svátečního dne v optimistické náladě, podpořené nadějemi na tradiční 'Santa Claus rally', která má historicky potenciál zvrátit sváteční korekce. S&P 500 se na poslední uzávěrce usadil na 7 378,44 bodu (+0,82 %) a Nasdaq 100 posílil na 27 865,04 bodu (+1,22 %). Investoři však současně vstřebávají listopadová data preferovaného inflačního ukazatele Fedu (PCE), která ukázala na zrychlení jádrové inflace na tříleté maximum.",
+      "Tento makroekonomický vývoj drží výnosy 10letých amerických dluhopisů vysoko na 5,03 %, což nadále komplikuje oceňování růstových a technologických aktiv. Přestože likvidita na trzích během dneška silně vysychá kvůli blížícím se svátkům, technologičtí lídři a energetické společnosti spojené s napájením AI datových center nadále přitahují institucionální kapitál.",
+      "Dnešní seance tak bude spíše ve znamení nízkých objemů a pozičních úprav před koncem roku. Klíčovou otázkou zůstává, zda nízká likvidita nezpůsobí nečekané cenové výkyvy a zda lednové výsledkové období přinese potvrzení vysokých marží v technologickém sektoru."
+    ],
+    "second_order_effects": [
+      "Vyšší sazby (US10Y nad 5,00 %) nadále tlačí na valuace společností s vysokým P/E poměrem v technologickém sektoru.",
+      "Růst poptávky po bezuhlíkové energii pro AI datová centra žene akcie jaderných utilit jako Vistra a Constellation Energy k novým maximům.",
+      "Nízká likvidita během zkráceného obchodního dne zvyšuje riziko intradenní volatility navzdory celkově klidnému sentimentu."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "VST",
+      "CEG"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      },
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Strategická dohoda & M&A",
+      "headline": "Vistra a Amazon cílí na 960MW SMR deployment v Pensylvánii",
+      "analysis": "Společnost Vistra Corp. se dostala do centra pozornosti po oznámení strategické dohody s Amazonem ohledně 960MW nasazení malých modulárních reaktorů (SMR) X-energy v Pensylvánii. Tento krok potvrzuje rostoucí trend přímého napojování velkých technologických hráčů na jaderné zdroje s cílem zajistit stabilní bezuhlíkovou energii pro AI infrastrukturu.",
+      "thesis_impact": "Dohoda dramaticky posiluje dlouhodobou růstovou tezi pro Vistra Corp. jakožto klíčového dodavatele baseload energie pro hyperscalery.",
+      "sources": [
+        {
+          "name": "Utility Dive",
+          "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Sektorový růst",
+      "headline": "Constellation Energy těží z poptávky po jaderné energii",
+      "analysis": "Akcie CEG zaznamenaly v posledním týdnu silnou 15% rally, taženou vlnou transakcí v sektoru čisté energie a rostoucí regulovanou poptávkou po datových centrech. Analytici a investoři přehodnocují valuace vzhledem k exkluzivnímu postavení firmy na americkém trhu s jadernými elektrárnami.",
+      "thesis_impact": "Silná poptávka podporuje robustní peněžní toky společnosti a potvrzuje atraktivitu utilit s jaderným mixem.",
+      "sources": [
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/constellation-energy-just-gained-15-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-6vj5v9hw&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Regulace & AI trh",
+      "headline": "Microsoft čelí varováním před novými kybernetickými hrozbami",
+      "analysis": "Generální ředitel Microsoftu upozornil na rostoucí a nákladné hrozby v oblasti kybernetické bezpečnosti poháněné umělou inteligencí. Současně OpenAI, v níž má Microsoft značný podíl, obnovila používání experimentálního AI modelu po předchozích úpravách předplatného.",
+      "thesis_impact": "Bezpečnostní rizika zvyšují náklady na vývoj korporátního softwaru, ale zároveň posilují poptávku po Microsoft Security řešeních.",
+      "sources": [
+        {
+          "name": "The Street",
+          "url": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Tržní kontext",
+      "headline": "NVIDIA uzavřela na 140,81 USD, trhy hodnotí milníky AI v roce 2026",
+      "analysis": "Akcie NVIDIA si připsaly +4,36 % na 140,81 USD v rámci širší technologické rally. Komentáře trhu se ohlížejí za klíčovými milníky AI a hodnotí udržitelnost marží polovodičového gigantu před únorovým zveřejněním výsledků.",
+      "thesis_impact": "Pozice NVIDIE jako dominantního dodavatele AI akcelerátorů zůstává neotřesena navzdory makro tlakům.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "SEC hlášení & Fundamenty",
+      "headline": "Micron reportuje standardní insider transakce, fundamenty zůstávají pevné",
+      "analysis": "Podle nejnovějšího hlášení SEC EDGAR Form 4 proběhly standardní interní transakce s akciemi společnosti. Analytici mezitím upozorňují, že medvědí sázky na polovodičový cyklus pamětí mohou být vzhledem k silným fundamentům předčasné.",
+      "thesis_impact": "Form 4 hlášení nepřináší žádné materiální narušení investiční teze, poptávka po HBM pamětech pro AI zůstává klíčovým driverem.",
+      "sources": [
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/xslF345X06/primarydocument.xml"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Analytický výhled",
+      "headline": "Alphabet drží podporu analytiků, silný růst cloudové divize",
+      "analysis": "Analytické domy jako Yorkville Ives udržují rating 'outperform' s cílovou cenou 400 USD, opírajíce se o silnou expanzi Google Cloud a vlastní čipy TPU. Akcie se obchodovaly mírně níže na 289,42 USD (-0,17 %) v nízkém svátečním objemu.",
+      "thesis_impact": "Stabilní růst cloudových služeb nadále diverzifikuje příjmy mimo závislost na reklamě.",
+      "sources": [
+        {
+          "name": "Proactive Investors",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104075/yorkville-ives-maintains-outperform-rating-on-alphabet-with-400-target-as-cloud-and-tpus-drive-growth-1104075.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Dividendy a pozice",
+      "headline": "NextEra Energy si udržuje stabilní dividendový výnos",
+      "analysis": "Akcie NextEra Energy posílily o +0,59 % na 83,53 USD. Analýzy trhu vyzdvihují stabilní růst dividend a silnou pozici v oblasti obnovitelných zdrojů v porovnání s peer skupinou.",
+      "thesis_impact": "Defenzivní charakter a stabilní cash flow poskytují oporu v prostředí zvýšených úrokových sazeb.",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/23/nextera-energy-and-xcel-energy-both-yield-3-but-one-has-grown-its-dividend-nearly-twice-as-fast/"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Týdenní žádosti o podporu v nezaměstnanosti (Initial Jobless Claims)",
+        "importance": "High",
+        "consensus": "215 tis.",
+        "previous": "212 tis."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
