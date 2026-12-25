@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "edition_date": "2026-12-25",
+    "generated_at_cet": "13:20 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Sváteční seance na Wall Street přináší optimismus, poptávka po AI infrastruktuře pohání energetický sektor",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Wall Street uzavřela v zisku, energetické giganty těží z jaderných dohod",
+    "top_bullets": [
+      "Index S&P 500 vzrostl o 0,71 % na 7 430,93 bodu v zkrácené sváteční seanci, čímž přiživil naděje na tradiční Santa Claus rally.",
+      "Vistra (VST) a Constellation Energy (CEG) těží z rostoucí poptávky po bezuhlíkové energii pro AI datacentra a varování sítě PJM před výpadky.",
+      "Výnosy 10letých amerických dluhopisů se stabilizovaly na 5,03 %, přičemž index VIX klesl o 5,48 % na 14,82 bodu."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 430,93",
+      "change_pct": 0.71
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "28 003,51",
+      "change_pct": 0.5
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 539,15",
+      "change_pct": 0.86
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 701,40",
+      "change_pct": 0.47
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,03 %",
+      "change_bp": 0.0
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "14,82",
+      "change_pct": -5.48
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,06",
+      "change_pct": -0.29
+    }
+  ],
+  "lead_story": {
+    "title": "Sváteční seance na Wall Street přináší optimismus, poptávka po AI infrastruktuře pohání energetický sektor",
+    "summary_paragraphs": [
+      "Americké akciové trhy uzavřely předvánoční zkrácenou seanci v silném plusu, když hlavní index S&P 500 přidal 0,71 % na 7 430,93 bodu a technologický Nasdaq 100 posílil o 0,50 % na 28 003,51 bodu. Trhy tak reagují na přetrvávající nákupní sentiment a naděje na tzv. Santa Claus rally. Investoři nadále ignorují mírný tlak na dluhopisovém trhu, kde se výnosy 10letých amerických státních dluhopisů drží na 5,03 %.",
+      "Pozornost trhu se kromě tradičních technologických lídrů přesouvá k energetické infrastruktuře. Varování provozovatele přenosové soustavy PJM před možnými spolehlivostními problémy a nedostatkem kapacity v roce 2027 hraje do karet energetickým gigantům, jako jsou Vistra Corp. a Constellation Energy. Tyto společnosti těží z masivních investic technologických hegemonů do jaderného napájení nových datacentrouých center.",
+      "Zatímco Alphabet (GOOGL) rozšiřuje svůj vliv v oblasti proprietárních čipů TPU, což vytváří tlak na cenovou dominanci Nvidie (NVDA), dodavatelské řetězce v polovodičovém sektoru zůstávají pod silným tlakem poptávky po pokročilé paměti. Micron Technology (MU) tak nadále těží z dlouhodobých kontraktů, které zajišťují silnou cenovou sílu i přes mírné stlačování násobků ocenění."
+    ],
+    "second_order_effects": [
+      "Růst cen energií pro datacentra zvyšuje provozní náklady menších AI start-upů a zvýhodňuje technologické giganty s vlastními energetickými korporátními PPA smlouvami.",
+      "Stabilizace výnosů 10letých dluhopisů na 5,03 % udržuje diskontní sazby pro oceňování růstových technologických firem na zvýšené úrovni, což nutí trh vybírat si pouze silné fundamentální lídry."
+    ],
+    "affected_tickers": [
+      "VST",
+      "CEG",
+      "NVDA",
+      "GOOGL",
+      "MU",
+      "MSFT"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "Utility Dive",
+        "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 5,
+      "sentiment": "Bullish",
+      "event_type": "Strategická expanze & AI Deal",
+      "headline": "Vistra a Amazon rozvíjejí jaderný projekt SMR v Pensylvánii s kapacitou 960 MW",
+      "analysis": "Vistra Corp. těží z obří dohody s Amazonem na rozvoji malých modulárních reaktorů (SMR) X-energy v Pensylvánii. Varování generálního ředitele sítě PJM před riziky spolehlivosti sítě v roce 2027 navíc podtrhuje extrémní tržní sílu a cenovou prémii provozovatelů bezuhlíkových zdrojů.",
+      "thesis_impact": "Dohoda s Amazonem a strukturální nedostatek kapacity sítě zásadně vylepšují dlouhodobou investiční tezi pro VST jako klíčového dodavatele energie pro AI.",
+      "sources": [
+        {
+          "name": "Utility Dive",
+          "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+        },
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/pjms-ceo-warns-of-a-legitimate-reliability-threat-and-possible-outages-in-2027-thats-pricing-power-for-constellation-and-vistra"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Technologický posun & Konkurence",
+      "headline": "Čipy TPU od Alphabetu ohrožují cenovou dominanci Nvidie na trhu s AI hardwarem",
+      "analysis": "Analytici upozorňují, že vlastní čipy TPU od Alphabetu získávají na atraktivitě a mohou se stát novým standardem srovnatelným s AWS. Tento vývoj přímo narušuje monopolní marže a cenovou sílu Nvidie v segmentu akcelerátorů umělé inteligence.",
+      "thesis_impact": "Silná diverzifikace Alphabetu do vlastního křemíku posiluje jeho pozici v hodnotovém řetězci AI a snižuje závislost na externích dodavatelích.",
+      "sources": [
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bullish",
+      "event_type": "Strukturální nedostatek nabídky",
+      "headline": "Očekávaný silný tlak na dodavatelský řetězec v roce 2027 posiluje cenovou sílu Micronu",
+      "analysis": "Odborníci varují před extrémním zúžením dodavatelského řetězce v roce 2027, což vzhledem k rostoucí poptávce po pamětech HBM pro AI prodlužuje trvání paměťové krize. Delší kontrakty poskytují Micronu vyšší viditelnost tržeb.",
+      "thesis_impact": "Strukturální nedostatek paměťových čipů nadále podporuje marže společnosti a vyvažuje rizika spojená s mírným poklesem valučních násobků.",
+      "sources": [
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Tržní poptávka",
+      "headline": "Constellation Energy těží z růstu cen elektřiny a napjaté přenosové kapacity",
+      "analysis": "Akcie CEG zůstávají v centru pozornosti institucionálních investorů díky silné poptávce po spolehlivých bezemisních dodávkách elektřiny pro nové datacentrové kapacity v USA.",
+      "thesis_impact": "Stabilní cash flow a dlouhodobé kontrakty s technologickými giganty chrání firmu před volatilitou v širším energetickém sektoru.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-attracting-130003096.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Změna platebních podmínek",
+      "headline": "Nvidia upravuje platební podmínky v reakci na finanční a konkurenční tlak",
+      "analysis": "Podle zpráv z trhu přistoupila Nvidia k úpravám platebních podmínek pro vybrané odběratele, což odráží rostoucí konkurenční tlak ze strany vlastních čipů velkých hyperscalerů.",
+      "thesis_impact": "Přestože poptávka po čipech Blackwell zůstává robustní, konkurenční tlak na marže bude vyžadovat detailní sledování v nadcházejících výsledcích.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Regulační dohled",
+      "headline": "Administrativa zpřísňuje dohled nad offshorováním bílých límečků, Microsoft pod drobnohledem",
+      "analysis": "Nové kroky americké administrativy zaměřené na omezení přeshraničního outsourcování bílých límečků přinášejí zvýšenou regulační pozornost na velké technologické korporace včetně Microsoftu.",
+      "thesis_impact": "Regulační tlak může mírně prodloužit procesy schvalování podnikových struktur, dlouhodobá AI strategie cloudu Azure však zůstává nedotčena.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Transakce s infrastrukturou",
+      "headline": "NextEra Energy si ponechá 30% podíl v XPLR Infrastructure po transakci za 1,04 miliardy USD",
+      "analysis": "NextEra Energy optimalizuje své portfolio prodejem podílů v infrastruktuře, což jí uvolňuje kapitál pro další investice do rozvoje obnovitelných zdrojů a posílení přenosové sítě.",
+      "thesis_impact": "Běžná kapitálová realokace bez zásadního dopadu na okamžitou investiční tezi.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-keep-30-201737777.html"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Týdenní žádosti o podporu v nezaměstnanosti (Initial Jobless Claims)",
+        "importance": "High",
+        "consensus": "215 tis.",
+        "previous": "212 tis."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

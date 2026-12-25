@@ -1,5 +1,19 @@
 [
   {
+    "edition_date": "2026-12-25",
+    "headline": "Sváteční seance na Wall Street přináší optimismus, poptávka po AI infrastruktuře pohání energetický sektor",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "VST",
+      "CEG",
+      "NVDA",
+      "GOOGL",
+      "MU",
+      "MSFT"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-24",
     "headline": "Trhy otevírají zkrácenou štědrovečerní seanci s nadějí na sváteční rally, inflační tlaky však nutí k obezřetnosti",
     "market_regime": "Cautious / Rates-Driven",
