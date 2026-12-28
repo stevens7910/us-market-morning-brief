@@ -1,5 +1,17 @@
 [
   {
+    "edition_date": "2026-12-28",
+    "headline": "Geopolitický šok v Karibiku: Úder na Kubu a přelomová rétorika vůči Fedu mění makroekonomický ráz",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-25",
     "headline": "Sváteční seance na Wall Street přináší optimismus, poptávka po AI infrastruktuře pohání energetický sektor",
     "market_regime": "Cautious / Rates-Driven",

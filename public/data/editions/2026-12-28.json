@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "edition_date": "2026-12-28",
+    "generated_at_cet": "15:28 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Geopolitický šok v Karibiku: Úder na Kubu a přelomová rétorika vůči Fedu mění makroekonomický ráz",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Geopolitická bouře a útok na Kubu otřásají futures, Fed čelí ostré kritice",
+    "top_bullets": [
+      "Americká armáda provedla cílený úder na Kubu, což vedlo k uzavření vzdušného prostoru FAA a okamžitému tlaku na futures.",
+      "Prezident Trump ostře zkritizoval Federální rezervní systém a vyzval k razantnímu snížení sazeb, zatímco výnosy 10Y US bondů se drží na 5,03 %.",
+      "Technologický sektor čelí kromě geopolitiky také obavám z nových kanadských cel a regulace AI agentů po varování šéfa Microsoftu."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 430,93",
+      "change_pct": 0.71
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "28 003,51",
+      "change_pct": 0.5
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 539,15",
+      "change_pct": 0.86
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 701,40",
+      "change_pct": 0.47
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,03 %",
+      "change_bp": -0.2
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "16,86",
+      "change_pct": 13.77
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,39",
+      "change_pct": 0.31
+    }
+  ],
+  "lead_story": {
+    "title": "Geopolitický šok v Karibiku: Úder na Kubu a přelomová rétorika vůči Fedu mění makroekonomický ráz",
+    "summary_paragraphs": [
+      "Pondělní ranní futures na Wall Street zaznamenaly prudký výprodej v reakci na nečekaný vojenský zásah Spojených států na Kubě. Federální úřad pro letectví (FAA) okamžitě uzavřel vzdušný prostor nad ostrovem pro komerční lety, což vyvolalo obavy z širší regionální nestability a dalšího eskalačního kola. Trhy, které dosud uzavíraly v silném býčím trendu (S&P 500 na 7 430,93 bodu), tak čelí náhlému geopolitickému testu odolnosti.",
+      "Situaci navíc vyostřil prezident Trump, který označil Federální rezervní systém za „nejnebezpečnějšího nepřítele“ USA a podpořil okamžité snížení sazeb. Tento nátlak na centrální banku přichází v době, kdy se výnosy 10letých amerických dluhopisů pohybují na 5,03 % a index VIX vyskočil o 13,77 % na 16,86 bodu. Investoři tak musí znovu přehodnocovat rizikovou prémii v prostředí vysokých sazeb a politického vměšování do měnové politiky.",
+      "Kromě geopolitiky visí nad trhy hrozba obchodních válek. Administrativa zvažuje uvalení až padesátiprocentních cel na kanadská vozidla a autodíly s účinností již od 1. ledna. Takto agresivní protekcionistická opatření okamžitě dopadají na dodavatelské řetězce a vyvolávají nervozitu v cyklických sektorech a automobilovém průmyslu."
+    ],
+    "second_order_effects": [
+      "Růst indexu VIX a geopolitická nervozita vedou k rotaci do bezpečných přístavů a tlačí dolů rizikovější růstové a technologické tituly.",
+      "Hrozba cel na kanadská auta ohrožuje marže tradičních automobilek a dodavatelů dílů s přímým dopadem na širší průmyslový sektor.",
+      "Ostrá rétorika vůči Fedu udržuje výnosy dluhopisů na 5% hranici, což nadále drží pod tlakem valuace společností s vysokou durací."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & AI Výhled",
+      "headline": "Satya Nadella varuje před nekontrolovaným utrácením za AI a volá po nouzové brzdě pro agenty",
+      "analysis": "Generální ředitel Microsoftu Satya Nadella vydal ostré varování ohledně šílenství kolem investic do umělé inteligence a vyzval k zavedení nouzových brzd pro autonomní AI agenty. Tyto komentáře přicházejí v době, kdy trh s obavami sleduje obří objemy hotovosti spalované technologickými giganty na budování infrastruktury. Zpráva okamžitě podkopala sentiment vůči nákladným AI projektům.",
+      "thesis_impact": "Zvýšená regulace a nutnost zpomalit agresivní AI investice mohou krátkodobě zatížit provozní marže, i nadále však posilují důraz na kvalitu a monetizaci enterprise softwaru.",
+      "sources": [
+        {
+          "name": "CNBC / Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Geopolitika & Trh",
+      "headline": "Paměťové akcie oslabují po stažení firmy CXMT ze sankčního seznamu a kvůli celkovému tlaku na polovodiče",
+      "analysis": "Akcie společnosti Micron čelí prodejnímu tlaku v návaznosti na krok Pentagonu, který odstranil čínského konkurenta CXMT ze seznamu subjektů podle paragrafu 1260H, což zvyšuje obavy z budoucí cenové konkurence v oblasti pamětí. Tento faktor v kombinaci s širším poklesem technologických futures po zprávách z Kuby stlačil akcie dolů.",
+      "thesis_impact": "Přestože Micron těží z dlouhodobých dodávek pro Apple, uvolnění restrikcí vůči čínské konkurence může vyvolat tlak na marže v cyklickém paměťovém sektoru.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5104688"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Bezpečnost & AI",
+      "headline": "Google následuje Anthropic a blokuje AI v narušování široce používané kryptografie",
+      "analysis": "Google oznámil bezpečnostní opatření, která zabrání modelům umělé inteligence v prolomování standardních kryptografických algoritmů. Krok následuje po podobných krocích konkurence a reaguje na rostoucí obavy regulátorů z bezpečnostních rizik spojených s generativní AI. Na provozní výkonnost má opatření neutrální, ale posiluje etický rámec vývoje.",
+      "thesis_impact": "Preventivní bezpečnostní opatření snižují riziko budoucích regulačních zásahů, avšak nemění okamžitou tržní tezi pro akcie.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Akcie pod tlakem širšího geopolitického výprodeje a exportních kontrol",
+      "analysis": "NVIDIA čelí rannímu poklesu v premarketu vlivem celkové averze k riziku po americkém úderu na Kubu a přetrvávajícím obavám z vyšetřování vývozních restrikcí. Michael Burry mezitím poukazuje na možné alternativy v sektoru, což udržuje opatrnost mezi institucionálními investory.",
+      "thesis_impact": "Fundamentální pozice lídra v AI zůstává silná, avšak makroekonomická a geopolitická rizika zvyšují krátkodobou volatilitu.",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový výhled",
+      "headline": "Dohoda s Amazonem zůstává hlavním tématem pro růst energetického sektoru v roce 2027",
+      "analysis": "Analytici nadále vyzdvihují strategický význam smlouvy mezi Vistrou a Amazonem pro napájení datových center, což dává utilitám silnou pozici. Bez nových čerstvých korporátních zpráv za posledních 24 hodin však tituly vyčkávají na širší tržní impuls.",
+      "thesis_impact": "Dlouhodobá teze napojení energetiky na poptávku po AI centrech zůstává nedotčená.",
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/28/prediction-vistras-amazon-deal-could-start-changing-the-story-in-2027/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 1,
+      "sentiment": "Neutral",
+      "event_type": "Tržní šum",
+      "headline": "Bez nových zásadních korporátních zpráv",
+      "analysis": "Obchodování s titulem probíhá bez významných vlastních zpráv za uplynulých 24 hodin, akcie primárně reflektují širší pohyby v defenzivním sektoru utilit.",
+      "thesis_impact": "Žádný přímý dopad na investiční tezi.",
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/26/the-air-taxi-boom-will-need-a-lot-of-power-3-energy-stocks-that-could-benefit/?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 1,
+      "sentiment": "Neutral",
+      "event_type": "Tržní šum",
+      "headline": "Rutinní dividendové komentáře a sektorové přehledy",
+      "analysis": "Akcie NextEra Energy se objevují v běžných přehledech dividendových výnosů, avšak žádné nové fundamentální události nebyly publikovány.",
+      "thesis_impact": "Žádný dopad na investiční tezi.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nextera-061500774.html"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "16:00",
+        "event": "Index výrobní aktivity dallaského Fedu (Dallas Fed Manufacturing Index)",
+        "importance": "Medium",
+        "consensus": "-4,2",
+        "previous": "-3,5"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
