@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "edition_date": "2026-12-29",
+    "generated_at_cet": "14:38 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Dluhopisová past: Výnosy nad 5 % testují odolnost technologických lídrů",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Výnosy 10letých dluhopisů nad 5 % a geopolitická tenze tlumí optimismus",
+    "top_bullets": [
+      "Výnos 10letých amerických státních dluhopisů se stabilizoval nad hranicí 5,06 %, což zvyšuje tlak na valuace růstových titulů a technologií.",
+      "Geopolitické napětí v souvislosti s akcemi USA proti Kubě a rétorika kolem Hormuzského průlivu udržují volatilitu (VIX 15,79) na zvýšené úrovni.",
+      "Sektor utilit čelí tlaku na prodej, zatímco trh vyhlíží zápis z jednání Fedu a spekuluje o dopadech nové regulační politiky na energetický mix."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 418,97",
+      "change_pct": -0.16
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 924,63",
+      "change_pct": -0.28
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 481,92",
+      "change_pct": -0.11
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 692,19",
+      "change_pct": -0.34
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,06 %",
+      "change_bp": 2.4
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "15,79",
+      "change_pct": 2.33
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,47",
+      "change_pct": 0.07
+    }
+  ],
+  "lead_story": {
+    "title": "Dluhopisová past: Výnosy nad 5 % testují odolnost technologických lídrů",
+    "summary_paragraphs": [
+      "Americké finanční trhy vstupují do konce roku 2026 v režimu defenzivní opatrnosti. Klíčovým determinantem sentimentu zůstává výnosová křivka, kde 10letý americký dluhopis setrvává nad kritickou hranicí 5,06 %. Tento nárůst, živený obavami z aukční dynamiky a makroekonomické nejistoty, přímo komprimuje diskontní sazby pro oceňování budoucích peněžních toků v sektorech s vysokým P/E násobkem, jako jsou polovodiče a software.",
+      "Současně s dluhopisovou nervozitou čelí trh zvýšené geopolitické prémii. Americké vojenské akce v karibském regionu spolu s nejistotou ohledně ropných toků přes Hormuzský průliv nutí investory k přehodnocení rizikových portfolií. Ačkoliv Wall Street zatím absorbuje tyto šoky bez paniky, narůstající korelace mezi makroekonomickými daty a volatilitou signalizuje, že prostor pro chybné kroky firemních lídrů se dramaticky zmenšil.",
+      "Pozornost se nyní stáčí k zápisu z posledního zasedání Fedu, který bude muset vyjasnit, zda je současná úroveň sazeb udržitelná v prostředí, kde fiskální politika začíná narážet na limity kapacity trhu s vládním dluhem. Pro technologické giganty, kteří dominovali letošnímu roku, znamená toto prostředí nutnost obhájit marže nikoliv pouhým růstem, ale provozní efektivitou."
+    ],
+    "second_order_effects": [
+      "Zvýšené náklady na kapitál negativně ovlivňují sektor utilit (CEG, VST), kde investoři přehodnocují dividendové výnosy v porovnání s bezrizikovými dluhopisy.",
+      "Fragmentace AI infrastruktury: Zákazníci cloudu začínají požadovat alternativy k NVDA, což by mohlo narušit dosavadní dominantní postavení v cenotvorbě čipů.",
+      "Cyklika paměťových čipů (MU): Hrozba přebytku nabídky NAND a slabších cenových trendů vytváří medvědí výhled pro kapitálové výdaje výrobců."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "CEG",
+      "VST",
+      "MSFT"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      },
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Tržní varování",
+      "headline": "TrendForce varuje před 8% propadem cen NAND",
+      "analysis": "Analytici TrendForce upozorňují na narůstající tlaky na ceny NAND pamětí, což přímo zasahuje marže Micronu. S akcií o 39 % níže od června 2026 a diskusemi o potenciální nabídkové glutě na trhu, investoři přehodnocují udržitelnost růstové teze.",
+      "thesis_impact": "Krátkodobý tlak na marže může vyústit v revizi ziskových očekávání pro rok 2027.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-warns-8-nand-price-123521861.html"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Firemní výsledky & Trh",
+      "headline": "Akcie pod tlakem navzdory 43% nárůstu zisku",
+      "analysis": "Constellation Energy reportuje solidní provozní výsledky, nicméně cena akcií reaguje negativně. Investoři pravděpodobně vybírají zisky v prostředí vyšších výnosů dluhopisů, které činí dividendové výnosy utilit méně atraktivními.",
+      "thesis_impact": "Fundamentálně silná firma, ale technicky v korekčním módu kvůli makroekonomickým faktorům.",
+      "sources": [
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/stock/ceg/articles/639791/constellation-energy-stock-fell-while-its-profit-rose-43/2026-12-29"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Institucionální aktivita",
+      "headline": "Změny v držení akcií managementem",
+      "analysis": "Poslední hlášení SEC Form 4 reflektuje rutinní operace s akciemi, což při současné ceně $141,85 nepředstavuje změnu fundamentální teze. Trh se však soustředí na sílící konkurenční tlaky a požadavky zákazníků na alternativy v AI čipech.",
+      "thesis_impact": "Hlášení SEC nejsou indikátorem zásadní změny výhledu, spíše potvrzují stabilní vnitřní procesy.",
+      "sources": [
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "16:00",
+        "event": "Prodeje nových domů (New Home Sales)",
+        "importance": "Medium",
+        "consensus": "650 tis.",
+        "previous": "610 tis."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

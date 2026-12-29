@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-29",
+    "headline": "Dluhopisová past: Výnosy nad 5 % testují odolnost technologických lídrů",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MU",
+      "CEG",
+      "VST",
+      "MSFT"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-28",
     "headline": "Geopolitický šok v Karibiku: Úder na Kubu a přelomová rétorika vůči Fedu mění makroekonomický ráz",
     "market_regime": "Cautious / Rates-Driven",
