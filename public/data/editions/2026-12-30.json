@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "edition_date": "2026-12-30",
+    "generated_at_cet": "13:55 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Konec roku na Wall Street ve znamení vysokých sazeb a obav z lednového zasedání Fedu",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Wall Street vyhlíží Fed minutes, 10Y výnos na 5,06 % a technologický tlak",
+    "top_bullets": [
+      "Americké akciové futures mírně posilují, zatímco trh v závěru roku vyhlíží zápis z posledního zasedání Fedu a bojuje s technickým tlakem.",
+      "Výnos 10letých amerických dluhopisů (US10Y) se drží vysoko na úrovni 5,06 %, což nadále komplikuje valuace růstových a technologických titulů.",
+      "Alphabet (GOOGL) čelí SEC hlášením a novým regulačním výzvám před blížícím se slyšením šéfů Big Tech v Kongresu."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 393,40",
+      "change_pct": -0.34
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 755,77",
+      "change_pct": -0.6
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "50 455,94",
+      "change_pct": -0.05
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 686,33",
+      "change_pct": -0.22
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,06 %",
+      "change_bp": 2.8
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "15,60",
+      "change_pct": 0.32
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "106,92",
+      "change_pct": 0.1
+    }
+  ],
+  "lead_story": {
+    "title": "Konec roku na Wall Street ve znamení vysokých sazeb a obav z lednového zasedání Fedu",
+    "summary_paragraphs": [
+      "Závěr roku 2026 přináší na americké finanční trhy nervozitu spojenou s přetrvávajícím tlakem na dluhopisovém trhu. Výnos 10letých amerických státních dluhopisů (US10Y) se usadil na 5,06 % po dalším přírůstku o 2,8 bazických bodů, což nadále drží pod tlakem prémiové valuace v technologickém sektoru. Hlavní akciové indexy na poslední uzávěrce oslabily – S&P 500 klesl o 0,34 % na 7 393,40 bodu a Nasdaq 100 odepsal 0,60 % na 27 755,77 bodu.",
+      "Investoři nyní upírají zrak k nadcházejícímu zveřejnění zápisu z prosincového zasedání Fedu (tzv. Fed minutes), které by mělo poskytnout detailnější vhled do debat centrálních bankéřů o dalším směřování měnové politiky. Přestože část stratégů sází na dřívější holubičí obrat, robustní makroekonomická data a neustávající kapitálové výdaje do umělé inteligence nutí trh přehodnocovat dosavadní optimismus.",
+      "Technologický sektor navíc čelí strukturálním výzvám v podobě blížícího se společného slyšení šéfů největších technologických firem (včetně Alphabetu, Mety, Applu a OpenAI) před nově zvoleným Kongresem. Diskuze o přísnějších bezpečnostních pravidlech a antimonopolním tlaku mohou sice velkým hráčům pomoci upevnit dominantní pozici na úkor menších konkurentů, krátkodobě však zvyšují regulační prémii v cenách akcií."
+    ],
+    "second_order_effects": [
+      "Vyšší reálné sazby a 5% výnos na 10Y dluhopisech nutí institucionální investory přehodnocovat alokaci kapitálu ve prospěch bezrizikového výnosu, což stlačuje násobky P/E u růstových a polovodičových firem.",
+      "Regulační tlak a blížící se slyšení v Kongresu zvyšují compliance náklady pro společnosti jako Alphabet a Microsoft, což mírně brzdí agresivní M&A aktivitu v oblasti AI start-upů."
+    ],
+    "affected_tickers": [
+      "SPX",
+      "NDX",
+      "GOOGL",
+      "MSFT",
+      "NVDA"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 4,
+      "sentiment": "Neutral",
+      "event_type": "Regulace & Insider hlášení",
+      "headline": "Alphabet čelí antimonopolnímu tlaku a novým regulačním výzvám před slyšením v Kongresu",
+      "analysis": "Společnost Alphabet figuruje v centru pozornosti kvůli sérii regulatorních hlášení SEC (Form 4 a Form 8-K položka 1.05) a blížícímu se společnému slyšení technologických lídrů v Kongresu. Trh nadále vyhodnocuje obří kapitálové výdaje do AI infrastruktury a rizika spojená s rostoucím antimonopolním dohledem. Akcie na poslední uzávěrce oslavily o 1,59 % na 285,55 USD.",
+      "thesis_impact": "Regulační rizika a vysoké investiční výdaje na AI vyžadují opatrnost v pozicích, přičemž dlouhodobá tezi zůstává silná díky dominanci ve vyhledávání a cloudu.",
+      "sources": [
+        {
+          "name": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/musk-altman-zuckerberg-pichai-and-amodei-are-headed-to-congress-together/"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext & CES 2027",
+      "headline": "Nvidia pod tlakem sazeb a silné konkurence v Číně před blížícím se veletrhem CES 2027",
+      "analysis": "Akcie Nvidia uzavřely na 140,11 USD (-1,23 %), přičemž analytici varují před vysokými očekáváními trhu v souvislosti s nadcházejícím veletrhem CES 2027. Konkurence v Číně sílí, což ilustrují rekordní prodeje společnosti Huawei, a investoři pečlivě sledují udržitelnost marží v polovodičovém sektoru.",
+      "thesis_impact": "Trh vyhlíží únorové výsledky (24. 2. 2027) jako hlavní katalyzátor, který ukáže, zda poptávka po AI čipech nadále překonává vysoká očekávání.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-stark-message-nvidia-121155400.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "AI strategický výhled",
+      "headline": "Microsoft rozšiřuje AI agenty a robotiku, Azure dohání náskok v cloudu",
+      "analysis": "Microsoft (závěr 461,84 USD, -0,41 %) čelí diskusím ohledně tempa adopce AI agentů podnikovou sférou, kde podle odhadů využívá agenty méně než 1 % korporací. Vedení zároveň sází na masivní expanzi v oblasti humanoidní robotiky a cloudových služeb Azure, kde se náskok vůči konkurenci ustálil.",
+      "thesis_impact": "Dlouhodobá investiční teze těží z monetizace produktů Copilot a Azure, nejbližší výsledky 27. ledna 2027 však budou klíčové pro ověření návratnosti AI investic.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — Technology",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-chief-predicts-100-115428595.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Bearish",
+      "event_type": "Tržní volatilita & Čína",
+      "headline": "Micron čelí prodejnímu tlaku a obavám z čínské konkurence",
+      "analysis": "Micron zaznamenal výrazný pokles o 4,54 % na 712,35 USD, přičemž akcie čelí negativnímu sentimentu a rostoucí konkurenci ze strany čínských hráčů v čele s Huawei. Analytici však upozorňují na silný fundament a hluboký diskont vůči širšímu trhu.",
+      "thesis_impact": "Krátkodobá volatilita a obavy z vývoje cen paměťových čipů testují trpělivost investorů před březnovými výsledky.",
+      "sources": [
+        {
+          "name": "StockTwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Bullish",
+      "event_type": "Sektorový kontext",
+      "headline": "Konstanta jaderné energetiky v éře AI datových center",
+      "analysis": "Constellation Energy (závěr 278,82 USD, +1,37 %) nadále těží z dlouhodobých smluv na dodávky bezuhlíkové jaderné energie pro technologické giganty, přestože sektor prochází selektivní rebalancí portfolií velkých investorů.",
+      "thesis_impact": "Utility s přímým napojením na dodávky energie pro datová centra nadále představují stabilní defenzivní růstový prvek.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — Energy",
+          "url": "https://finance.yahoo.com/energy/articles/cegs-competitive-retail-platform-support-142100126.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Energetické smlouvy",
+      "headline": "Vistra drží pozici díky novým dohodám o dodávkách jaderné energie",
+      "analysis": "Akcie Vistra uzavřely na 146,81 USD (-0,80 %). Valuace odrážejí nedávno uzavřené dlouhodobé kontrakty na jadernou energetiku, které zajišťují stabilní peněžní toky v prostředí vysokých úrokových sazeb.",
+      "thesis_impact": "Silná poptávka po čisté energii ze strany technologických firem poskytuje strukturální oporu.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-looks-reasonable-001208735.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Makro kontext",
+      "headline": "NextEra Energy odolává konkurenci dluhopisových výnosů",
+      "analysis": "NextEra Energy uzavřela beze změny na 84,15 USD (+0,01 %). Utility nadále čelí konkurenci ze strany 5% výnosů na 10letých státních dluhopisech, které investorům nabízejí srovnatelný bezrizikový výnos bez akciového rizika.",
+      "thesis_impact": "Atraktivita dividendových výnosů zůstává pod tlakem atraktivních sazeb na dluhopisovém trhu.",
+      "sources": [
+        {
+          "name": "Yahoo Finance — Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-stock-looks-160551504.html?.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "15:00",
+        "event": "Index cen domů S&P/Case-Shiller (S&P/Case-Shiller Home Price Indices)",
+        "importance": "Medium",
+        "consensus": "+3,8 %",
+        "previous": "+3,9 %"
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Spotřebitelská důvěra Conference Board (CB Consumer Confidence)",
+        "importance": "High",
+        "consensus": "112,0",
+        "previous": "111,7"
+      },
+      {
+        "time_cet": "20:00",
+        "event": "Zápis z jednání FOMC (Fed Minutes)",
+        "importance": "High",
+        "consensus": "—",
+        "previous": "—"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

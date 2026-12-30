@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-30",
+    "headline": "Konec roku na Wall Street ve znamení vysokých sazeb a obav z lednového zasedání Fedu",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "SPX",
+      "NDX",
+      "GOOGL",
+      "MSFT",
+      "NVDA"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-29",
     "headline": "Dluhopisová past: Výnosy nad 5 % testují odolnost technologických lídrů",
     "market_regime": "Cautious / Rates-Driven",
