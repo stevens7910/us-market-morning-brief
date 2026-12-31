@@ -1,5 +1,18 @@
 [
   {
+    "edition_date": "2026-12-31",
+    "headline": "Geopolitická bouře a nárůst výnosů: Americké trhy uzavírají rok v defenzivě pod tlakem ropy a sazeb",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "GOOGL",
+      "MSFT",
+      "NVDA",
+      "MU",
+      "CEG"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-30",
     "headline": "Konec roku na Wall Street ve znamení vysokých sazeb a obav z lednového zasedání Fedu",
     "market_regime": "Cautious / Rates-Driven",

@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "edition_date": "2026-12-31",
+    "generated_at_cet": "14:13 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Geopolitická bouře a nárůst výnosů: Americké trhy uzavírají rok v defenzivě pod tlakem ropy a sazeb",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Ropný šok a geopolitika tlačí výnosy nad 5,1 %, Alphabet řeší hackerský útok na Gemini",
+    "top_bullets": [
+      "Geopolitické napětí na Blízkém východě vyhnalo ceny ropy o 6 % výše a 10letý výnos amerických dluhopisů prorazil hranici 5,1 %.",
+      "Alphabet čelí materiální krizi kvůli krádeži zdrojového kódu umělé inteligence Gemini, což vyvolává obavy srovnatelné s incidentem SolarWinds.",
+      "Micron Technology zakončuje rok pod prodejním tlakem a nejdelší sérii poklesů od roku 2015 kvůli novým rizikům na čínském trhu."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 331,44",
+      "change_pct": -0.84
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 555,18",
+      "change_pct": -0.72
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "49 962,51",
+      "change_pct": -0.98
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 645,18",
+      "change_pct": -1.53
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,06 %",
+      "change_bp": -0.8
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "17,96",
+      "change_pct": 6.78
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "107,06",
+      "change_pct": 0.06
+    }
+  ],
+  "lead_story": {
+    "title": "Geopolitická bouře a nárůst výnosů: Americké trhy uzavírají rok v defenzivě pod tlakem ropy a sazeb",
+    "summary_paragraphs": [
+      "Závěr roku 2026 přináší na Wall Street výrazné ochlazení sentimentu, podpořené prudkým nárůstem cen ropy o 6 % v reakci na obavy z nových amerických úderů na Irán. Tento energetický šok okamžitě rezonoval na dluhopisovém trhu, kde výnos klíčových 10letých amerických státních dluhopisů (US 10Y Yield) vyskočil nad úroveň 5,1 %. Investoři tak na prahu roku 2027 čelí kombinaci přetrvávajících inflačních tlaků z komoditního sektoru a restriktivního měnového prostředí.",
+      "Hlavní akciové indexy na tuto makroekonomickou realitu zaregistrovaly hlubší propad. S&P 500 klesl o 0,84 % na 7 331,44 bodu, zatímco technologický Nasdaq 100 odepsal 0,72 % na 27 555,18 bodu. Ještě výrazněji utrpěly menší společnosti v indexu Russell 2000, který propadl o 1,53 %. Trhy tak symbolicky uzavírají silný rok 2026 pod silným vlivem makroekonomických rizik a geopolitiky.",
+      "Situaci dále komplikují specifické podnikové zprávy, zejména závažný bezpečnostní incident ve společnosti Alphabet, která potvrdila, že krádež zdrojového kódu jejího modelu Gemini představuje materiální událost. Tento narušený technologický perimetr vyvolává otázky ohledně zabezpečení AI infrastruktury a otevírá širší debatu o kybernetické bezpečnosti celého sektoru na začátku nového roku."
+    ],
+    "second_order_effects": [
+      "Růst 10letých výnosů nad 5,1 % zvyšuje diskontní sazby, což nadále vytváří tlak na valuace růstových a technologických akcií s dlouhou durací.",
+      "Skokový nárůst cen ropy a nové 15% cla na rafinované produkty (včetně mědi) mohou přinutit Federální rezervní systém (Fed) k opatrnějšímu postupu při případném snižování sazeb.",
+      "Bezpečnostní incident u Alphabetu okamžitě zvyšuje pozornost na sektor kybernetické bezpečnosti (firemní tituly jako PANW, CRWD, FTNT), které přebírají roli obranných pilířů portfolií."
+    ],
+    "affected_tickers": [
+      "GOOGL",
+      "MSFT",
+      "NVDA",
+      "MU",
+      "CEG"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Komunikační služby",
+      "signal_score": 5,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Bezpečnost",
+      "headline": "Alphabet přiznává materiální dopad po krádeži kódu Gemini AI",
+      "analysis": "Společnost potvrdila, že neautorizovaný únik zdrojového kódu umělé inteligence Gemini má pro firmu materiální charakter. Analytici incident přirovnávají k historickému narušení SolarWinds, což vyvolává obavy z přísnější regulace a dodatečných nákladů na zabezpečení.",
+      "thesis_impact": "Bezpečnostní incident dočasně narušuje důvěru investorů v náskok Alphabetu v oblasti generativní AI a zvyšuje systémové riziko pro celý sektor.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/hacker-stole-gemini-ai-code-120000931.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Tržní prostředí & Čína",
+      "headline": "Micron čelí nejdelší sérii poklesů od roku 2015 pod tlakem z Číny",
+      "analysis": "Akcie Micronu prožívají nejdelší sérii ztrátových seancí od roku 2015, k čemuž přispívají nové hrozby na čínském trhu a opatrnost ohledně budoucí poptávky po paměťových čipech. Wall Street nicméně navzdory výprodeji věří v oživení marží v průběhu roku 2027.",
+      "thesis_impact": "Krátkodobý tlak na marže a cyklická rizika v Asii testují přesvědčení investorů o trvalé síle paměťového supercyklu.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-faces-fresh-china-threat-105652818.html"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní výhled",
+      "headline": "Nvidia čelí debatám o ocenění a opatrnému vstupu do roku 2027",
+      "analysis": "Při ceně 136,67 USD (-2,46 %) se Nvidia ocitá v centru debat mezi býky (Gavin Baker), kteří považují akcii za levnou vůči metrikám růstu, a medvědy varujícími před prudkým začátkem roku v důsledku vysoké srovnávací základny.",
+      "thesis_impact": "Pozice Nvidie jako dominantního dodavatele AI hardwaru zůstává nezměněna, krátkodobá volatilita je však poháněna makroekonomickým otáčláním likvidity.",
+      "sources": [
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-ai-faces-a-very-rough-start-to-the-new-year-per-dan-niles-nvidia-holders-shouldnt-rush-to-buy?ref=yahoofinance&tlnk=yf-261231-6f9rw9v6&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Bullish",
+      "event_type": "Tržní výhled",
+      "headline": "Analytici vyzdvihují sílu bilance a pozici Microsoftu pro rok 2027",
+      "analysis": "S cenou na 462,17 USD (+0,07 %) zůstává Microsoft preferovanou volbou velkých institucí. Dan Ives z Wedbush označuje titul za jednu z nejpodceňovanějších mega-kapitálových společností s výhledem cílové ceny na 700 USD.",
+      "thesis_impact": "Silná rozvaha a diverzifikované cloudové příjmy poskytují Microsoftu optimální ochranu proti rostoucím sazbám.",
+      "sources": [
+        {
+          "name": "StockTwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-msft-700-stock-rough-2026-probably-most-underestimated-large-cap/cN3GuI2RaXg?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový kontext",
+      "headline": "Constellation Energy koriguje spolu se širším trhem",
+      "analysis": "Akcie CEG uzavřely na 270,99 USD se ztrátou 2,81 %, čímž překonaly pokles širšího trhu. Debaty se nadále vedou o efektivním využití jaderné floty pro přímé dodávky energie datovým centrům.",
+      "thesis_impact": "Dlouhodobá teze o poptávce energetických zdrojů pro AI zůstává platná, titul však krátkodobě podléhá plošnému prodejnímu tlaku v utilitách.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-suffers-214503252.html"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový kontext",
+      "headline": "Vistra hledá cestu zpět po ročním poklesu",
+      "analysis": "S cenou 142,48 USD (-2,95 %) reflektuje Vistra širší konsolidaci v sektoru energetiky. Nové dohody o dodávkách elektřiny sice posilují fundament, ale valuace jsou pod tlakem růstu dluhopisových výnosů.",
+      "thesis_impact": "Investoři vyčkávají na jasnější signály o maržích z nových kontraktů před dalším strukturálním nákupem.",
+      "sources": [
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/vistra-is-down-14-in-a-year-what-will-it-take-to-get-vst-stock-back-to-160?ref=yahoofinance&tlnk=yf-261231-hc4jqccq&.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Utility",
+      "signal_score": 1,
+      "sentiment": "Neutral",
+      "event_type": "Tržní šum",
+      "headline": "NextEra Energy stabilně v defenzivním módu",
+      "analysis": "Akcie NEE uzavřely na 83,12 USD (-1,22 %). Titul nadále těží ze statusu dividendového aristokrata, avšak vysoké bezrizikové sazby omezují jeho krátkodobý růstový potenciál.",
+      "thesis_impact": "Bezprostřední dopad na investiční tezi je minimální, akcie slouží primárně jako defenzivní prvek portfolia.",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/3-utility-dividend-stocks-to-buy-in-january-including-one-yielding-nearly-4/?.tsrc=rss"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Týdenní žádosti o podporu v nezaměstnanosti (Initial Jobless Claims)",
+        "importance": "High",
+        "consensus": "218 tis.",
+        "previous": "215 tis."
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}
