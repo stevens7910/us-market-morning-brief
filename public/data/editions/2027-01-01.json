@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "edition_date": "2027-01-01",
+    "generated_at_cet": "14:44 CET",
+    "market_regime": "Cautious / Rates-Driven",
+    "headline": "Trhy otevírají rok 2027 v napětí: Růst sazeb, cla na auta a nová AI regulace testují valuace technologických gigantů",
+    "reading_time_minutes": 4
+  },
+  "notification_payload": {
+    "short_title": "Ranní briefing: Výnosy 10Y dluhopisů na 5,20 % a nové regulace AI v New Yorku",
+    "top_bullets": [
+      "Americké akciové trhy uzavřely rok pod prodejním tlakem, když výnosy 10letých vládních dluhopisů vzrostly o 14,4 bps na 5,20 %.",
+      "V New Yorku nabyl účinnosti zákon RAISE Act, který zavádí přísnou regulaci a povinné hlášení incidentů pro vývojáře umělé inteligence do 72 hodin.",
+      "Administrativa navíc přitvrdila na obchodní frontě uvalením 35% cel na kanadský automobilový sektor."
+    ],
+    "has_critical_watchlist_event": true
+  },
+  "market_snapshot": [
+    {
+      "symbol": "SPX",
+      "label": "S&P 500",
+      "value": "7 265,61",
+      "change_pct": -0.9
+    },
+    {
+      "symbol": "NDX",
+      "label": "Nasdaq 100",
+      "value": "27 264,36",
+      "change_pct": -1.06
+    },
+    {
+      "symbol": "DJI",
+      "label": "Dow Jones",
+      "value": "49 520,78",
+      "change_pct": -0.88
+    },
+    {
+      "symbol": "RUT",
+      "label": "Russell 2000",
+      "value": "2 621,44",
+      "change_pct": -0.9
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10Y Yield",
+      "value": "5,20 %",
+      "change_bp": 14.4
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE VIX",
+      "value": "17,69",
+      "change_pct": 5.17
+    },
+    {
+      "symbol": "DXY",
+      "label": "US Dollar Index",
+      "value": "107,44",
+      "change_pct": 0.41
+    }
+  ],
+  "lead_story": {
+    "title": "Trhy otevírají rok 2027 v napětí: Růst sazeb, cla na auta a nová AI regulace testují valuace technologických gigantů",
+    "summary_paragraphs": [
+      "První dny roku 2027 přinášejí na americké finanční trhy vlnu nervozity. Index S&P 500 zakončil poslední seanci na 7 265,61 bodu (-0,90 %) a Nasdaq 100 oslabil o 1,06 % na 27 264,36 bodu. Hlavním katalyzátorem prodejního tlaku je razantní nár和 výnosů 10letých amerických dluhopisů (US10Y) o 14,4 bazických bodů na úroveň 5,20 %, což přímo dopadá na diskontní sazby budoucích peněžních toků a drtí valuace v technologickém sektoru.",
+      "Makropodmínky navíc komplikují nové geopolitické a regulatorní faktory. Bývalá a současná obchodní opatření, včetně neočekávaného navýšení cel na kanadský automobilový sektor na 35 %, zvyšují obavy z obnovených inflačních tlaků. Do toho v New Yorku oficiálně vstoupil v platnost zákon RAISE Act, který podmiňuje činnost předních AI hráčů přísným dohledem a povinností hlásit bezpečnostní incidenty do 72 hodin.",
+      "Investoři tak na prahu nového roku čelí kombinaci utaženějších finančních podmínek, vyšších nákladů na kapitál a rostoucí regulatorní zátěže. To se projevuje i na růstu indexu strachu CBOE VIX, který vyskočil o 5,17 % na 17,69 bodu, a posilování amerického dolaru (DXY na 107,44 bodu)."
+    ],
+    "second_order_effects": [
+      "Vyšší výnosy dluhopisů (US10Y na 5,20 %) nutí institucionální investory k přeceňování rizikových prémií a stahování kapitálu z vysoce ohodnocených technologických titulů.",
+      "Regulace RAISE Act v New Yorku vytváří precedent pro federální legislativu, což může zvýšit provozní a právní náklady pro společnosti jako Alphabet, Microsoft či Nvidia.",
+      "Růst cel na automobilový průmysl a obavy z globálních dodavatelských řetězců nepřímo doléhají na širší cyklickou spotřebu a průmyslový sektor."
+    ],
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+      },
+      {
+        "name": "Investing.com US Markets",
+        "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675"
+      }
+    ]
+  },
+  "watchlist_updates": [
+    {
+      "ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "sector": "Služby komunikace",
+      "signal_score": 4,
+      "sentiment": "Bearish",
+      "event_type": "Regulace & Compliance",
+      "headline": "Alphabet a další AI giganti čelí novému zákonu RAISE Act v New Yorku",
+      "analysis": "V New Yorku vstoupil v platnost zákon RAISE Act, který podrobuje vývojáře umělé inteligence včetně Googlu přísnému dohledu a zavádí povinnost reportovat kritické bezpečnostní incidenty do 72 hodin. Hlášení SEC EDGAR Form 4 zároveň ukazuje na interní transakce insiderů. Tato pravidla zvyšují compliance zátěž a právní rizika v klíčovém segmentu AI.",
+      "thesis_impact": "Regulatorní tlaky a rostoucí náklady na dodržování předpisů mohou krátkodobě zpomalit monetizaci AI produktů a negativně ovlivnit valuaci společnosti.",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        },
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/xslF345X06/ownership.xml"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext & Insider akce",
+      "headline": "Micron čelí debatám o ochlazení cen pamětí navzdory silným fundamentům",
+      "analysis": "Akcie Micronu odepsaly 2,61 % na 680,03 USD. Trh momentálně vstřebává zprávy o možném ochlazování cen pamětí DRAM a HBM, přičemž SEC EDGAR Form 4 eviduje nedávné transakce zasvěcených osob. Analytici poukazují na diskrepanci mezi nízkým forwardovým P/E násobkem a obavami z cyklickosti poptávky.",
+      "thesis_impact": "Nejistota ohledně udržitelnosti cyklu paměťových čipů v roce 2027 udržuje akcie ve zvýšené volatilitě, i když dlouhodobá teze postavená na AI infrastruktuře zůstává platná.",
+      "sources": [
+        {
+          "name": "Fool.com",
+          "url": "https://www.fool.com/investing/2027/01/01/a-major-research-firm-says-memory-prices-cooling-does-that-make-micron-a-sell/"
+        },
+        {
+          "name": "SEC EDGAR Form 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/xslF345X06/primarydocument.xml"
+        }
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Technologie",
+      "signal_score": 3,
+      "sentiment": "Neutral",
+      "event_type": "Tržní kontext",
+      "headline": "Nvidia pod tlakem rostoucích sazeb a diskusí o výdajích na AI infrastrukturu",
+      "analysis": "Tituly Nvidie uzavřely na 134,85 USD (-1,33 %) v důsledku celkového výprodeje technologického sektoru vyvolaného růstem výnosů 10letých dluhopisů na 5,20 %. Debaty na trhu se soustředí na to, zda budoucí kapitálové výdaje na AI infrastrukturu ve výši bilionů dolarů dokážou obhájit stávající prémiové valuace.",
+      "thesis_impact": "Dokud se stabilizují dluhopisové výnosy, Nvidia bude vykazovat zvýšenou korelaci s makroekonomickým sentimentem na úkor samotných firemních fundamentů.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technologie",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Tržní šum",
+      "headline": "Microsoft se drží v defenzivě, mezera v oblasti výpočetního výkonu přetrvává",
+      "analysis": "Akcie Microsoftu klesly o 1,05 % na 457,31 USD. Představitelé společnosti nadále upozorňují na přetrvávající mezeru v oblasti výpočetního výkonu (compute gap) pro cloudové AI aplikace, což sekundárně podporuje poptávku po dodavatelích čipů.",
+      "thesis_impact": "Pozice společnosti zůstává silná díky robustnímu cash flow, avšak krátkodobý tlak na technologický sektor omezuje prostor pro výraznější růst.",
+      "sources": [
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvdia"
+        }
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový kontext",
+      "headline": "Energetické utility čelí diskusím o načasování poptávky datových center",
+      "analysis": "Akcie CEG oslabily o 1,40 % na 267,20 USD v návaznosti na širší sektorovou korekci a opatrnější hlasy analytiků ohledně reálného tempa náběhu energetické spotřeby nových datových center v průběhu roku 2027.",
+      "thesis_impact": "Investiční teze dlouhodobých kontraktů na jadernou energii pro AI datová centra zůstává intaktní, trh však dočasně přehodnocuje rychlost realizace příjmů.",
+      "sources": [
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/opinion-most-of-the-data-center-load-wont-show-up-in-2027-thats-a-problem-for-constellation-and-vistra"
+        }
+      ]
+    },
+    {
+      "ticker": "VST",
+      "company_name": "Vistra Corp.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový kontext",
+      "headline": "Vistra pod prodejním tlakem spolu s širším sektorem utilit",
+      "analysis": "Tituly Vistra klesly o 2,67 % na 138,68 USD. Akcie nadále reflektují obavy z načasování růstu zátěže z technologického sektoru a konkurenční tlak v oblasti dodávek čisté energie.",
+      "thesis_impact": "Krátkodobá volatilita je hnána makroekonomickými faktory a rotací kapitálu z defenzivních růstových sektorů.",
+      "sources": [
+        {
+          "name": "TIKR Blog",
+          "url": "https://www.tikr.com/blog/opinion-most-of-the-data-center-load-wont-show-up-in-2027-thats-a-problem-for-constellation-and-vistra"
+        }
+      ]
+    },
+    {
+      "ticker": "NEE",
+      "company_name": "NextEra Energy, Inc.",
+      "sector": "Energetika / Utility",
+      "signal_score": 2,
+      "sentiment": "Neutral",
+      "event_type": "Sektorový kontext",
+      "headline": "NextEra Energy reflektuje vyšší úrokové sazby na dluhopisovém trhu",
+      "analysis": "Akcie NextEra Energy odepsaly 1,05 % na 82,25 USD. Růst výnosů 10letých amerických dluhopisů na 5,20 % snižuje relativní atraktivitu dividendových výnosů utilit vůči bezrizikovým aktivům.",
+      "thesis_impact": "Sazby zůstávají klíčovým protivětrem pro kapitálově náročné projekty v oblasti obnovitelných zdrojů.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nextera-energy-nee-suffers-larger-214503796.html"
+        }
+      ]
+    }
+  ],
+  "today_calendar": {
+    "macro_events": [
+      {
+        "time_cet": "14:30",
+        "event": "Týdenní žádosti o podporu v nezaměstnanosti (Initial Jobless Claims)",
+        "importance": "Medium",
+        "consensus": "215 tis.",
+        "previous": "214 tis."
+      },
+      {
+        "time_cet": "16:00",
+        "event": "Stavební výdaje (Construction Spending m/m)",
+        "importance": "Low",
+        "consensus": "+0,2 %",
+        "previous": "+0,3 %"
+      }
+    ],
+    "watchlist_earnings": []
+  }
+}

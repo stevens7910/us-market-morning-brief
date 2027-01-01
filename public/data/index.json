@@ -1,5 +1,17 @@
 [
   {
+    "edition_date": "2027-01-01",
+    "headline": "Trhy otevírají rok 2027 v napětí: Růst sazeb, cla na auta a nová AI regulace testují valuace technologických gigantů",
+    "market_regime": "Cautious / Rates-Driven",
+    "affected_tickers": [
+      "NVDA",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "has_critical_watchlist_event": true
+  },
+  {
     "edition_date": "2026-12-31",
     "headline": "Geopolitická bouře a nárůst výnosů: Americké trhy uzavírají rok v defenzivě pod tlakem ropy a sazeb",
     "market_regime": "Cautious / Rates-Driven",
